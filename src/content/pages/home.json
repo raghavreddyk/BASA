@@ -1,0 +1,127 @@
+{
+  "hero": {
+    "headline": "A clean bed in Bengaluru — tonight.",
+    "subheadline": "Verified PG beds, co-living rooms and studio flats. Book from 1 night. No broker, no deposit drama.",
+    "searchPlaceholder": "Which area? e.g. Koramangala, Indiranagar"
+  },
+  "featuredProperties": {
+    "sectionLabel": "Popular right now",
+    "sectionHeading": "Stays people are booking tonight",
+    "properties": [
+      {
+        "id": "prop-1",
+        "name": "Koramangala Co-living Studio",
+        "location": "Koramangala, Bengaluru",
+        "pricePerNight": "₹799",
+        "tag": "Co-living",
+        "description": "Private furnished room in a well-maintained co-living house. Wi-Fi, AC, hot water, and a shared kitchen — 5 min walk to 5th Block."
+      },
+      {
+        "id": "prop-2",
+        "name": "Indiranagar PG Bed",
+        "location": "Indiranagar, Bengaluru",
+        "pricePerNight": "₹499",
+        "tag": "PG Bed",
+        "description": "Clean single bed in a women-only PG. Meals included, 24/7 security, 10 min from 100 Feet Road."
+      },
+      {
+        "id": "prop-3",
+        "name": "HSR Layout Studio Flat",
+        "location": "HSR Layout, Bengaluru",
+        "pricePerNight": "₹1,200",
+        "tag": "Studio Flat",
+        "description": "Self-contained studio with a kitchenette, private bathroom and fast Wi-Fi. Ideal for work trips and exam stays."
+      }
+    ]
+  },
+  "howItWorks": {
+    "sectionLabel": "How it works",
+    "sectionHeading": "Book a bed in three taps",
+    "steps": [
+      {
+        "id": "step-1",
+        "number": "01",
+        "title": "Search",
+        "description": "Pick your area in Bengaluru, your dates, and whether you want a PG bed, co-living room or studio flat. Filter for women-only, men-only or unisex."
+      },
+      {
+        "id": "step-2",
+        "number": "02",
+        "title": "Book",
+        "description": "See real photos, honest ratings and the exact price per night — no hidden charges. Confirm your stay in seconds."
+      },
+      {
+        "id": "step-3",
+        "number": "03",
+        "title": "Check in",
+        "description": "Arrive to a verified, clean space. Your host's contact is shared the moment you book. We're here if anything goes wrong."
+      }
+    ]
+  },
+  "ownerCta": {
+    "sectionLabel": "For PG and co-living hosts",
+    "headline": "Empty beds cost you money. Fill them tonight.",
+    "subheadline": "List your PG, co-living house or flat on BASA. We bring you verified guests for 1-night or longer stays — no broker, no hassle.",
+    "benefits": [
+      "Free listing — no upfront fees",
+      "Verified guest profiles before every booking",
+      "Instant payouts after check-in",
+      "Dedicated host support 7 days a week"
+    ],
+    "ctaText": "List your space",
+    "ctaHref": "/list-your-property"
+  },
+  "stats": [
+    {
+      "id": "stat-1",
+      "value": "500+",
+      "label": "Verified beds in Bengaluru"
+    },
+    {
+      "id": "stat-2",
+      "value": "₹399",
+      "label": "Stays from per night"
+    },
+    {
+      "id": "stat-3",
+      "value": "4.8★",
+      "label": "Average guest rating"
+    },
+    {
+      "id": "stat-4",
+      "value": "1 night",
+      "label": "Minimum stay"
+    }
+  ],
+  "PROPERTY_TYPES": [
+    "All",
+    "PG Bed",
+    "Co-living",
+    "Studio Flat",
+    "Flat",
+    "Women-only",
+    "Men-only"
+  ],
+  "AUDIENCE_CHIPS": [
+    {
+      "id": "all",
+      "label": "All guests"
+    },
+    {
+      "id": "women",
+      "label": "Women-only"
+    },
+    {
+      "id": "men",
+      "label": "Men-only"
+    },
+    {
+      "id": "unisex",
+      "label": "Unisex"
+    },
+    {
+      "id": "inclusive",
+      "label": "Inclusive"
+    }
+  ]
+}

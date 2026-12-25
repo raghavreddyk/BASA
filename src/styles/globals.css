@@ -1,0 +1,260 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Noto+Sans+Kannada:wght@400;500&family=Noto+Sans+Devanagari:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Third-party brand colours (social share buttons) */
+    --social-whatsapp: 142 70% 49%;
+    --social-facebook: 214 89% 52%;
+    --social-x: 0 0% 0%;
+
+    /* Audience chip colours */
+    --chip-women-bg: 322 54% 93%;
+    --chip-women-fg: 322 54% 36%;
+    --chip-men-bg: 214 60% 93%;
+    --chip-men-fg: 214 60% 38%;
+    --chip-unisex-bg: 200 14% 91%;
+    --chip-unisex-fg: 200 14% 34%;
+
+    /* Core Colors — Basa Stays v2 */
+    /* Primary: Deep Teal #0E7C7B → hsl(180 78% 27%) */
+    --background: 36 33% 97%;           /* Warm Off-white #FAF7F2 */
+    --foreground: 205 32% 15%;          /* Ink #1B2B34 */
+    --card: 0 0% 100%;                  /* White #FFFFFF */
+    --card-foreground: 205 32% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 205 32% 15%;
+    --primary: 180 78% 27%;             /* Deep Teal #0E7C7B */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 205 14% 40%;           /* Secondary text #5B6B73 */
+    --secondary-foreground: 0 0% 100%;
+    --muted: 36 20% 94%;                /* Subtle warm grey */
+    --muted-foreground: 205 14% 40%;    /* #5B6B73 */
+    --accent: 16 80% 44%;               /* Burnt Coral #C9471A */
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 68% 56%;           /* Error #D64545 */
+    --destructive-foreground: 0 0% 100%;
+    --success: 145 54% 40%;             /* Success #2E9E5B */
+    --success-foreground: 0 0% 100%;
+    --warning: 38 83% 50%;              /* Warning #E8A317 */
+    --warning-foreground: 205 32% 15%;
+    --info: 217 91% 60%;                /* Info #3B82F6 */
+    --info-foreground: 0 0% 100%;
+    --border: 30 20% 88%;               /* #E6E1D8 */
+    --input: 30 20% 88%;
+    --ring: 180 78% 27%;
+
+    /* Extended Colors */
+    --chart-1: 180 78% 50%;
+    --chart-2: 180 78% 38%;
+    --chart-3: 180 78% 27%;
+    --chart-4: 16 80% 44%;
+    --chart-5: 205 32% 15%;
+
+    /* Sidebar Colors */
+    --sidebar: 0 0% 100%;
+    --sidebar-foreground: 205 32% 15%;
+    --sidebar-primary: 180 78% 27%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 16 80% 44%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 30 20% 88%;
+    --sidebar-ring: 180 78% 27%;
+
+    /* Typography */
+    --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Noto Sans Kannada", "Noto Sans Devanagari", sans-serif;
+    --font-heading: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-serif: ui-serif, Georgia, "Times New Roman", serif;
+    --font-mono: ui-monospace, "SF Mono", Monaco, "Cascadia Code", "Roboto Mono", Consolas, "Courier New", monospace;
+
+    /* Border Radius — 8px grid */
+    --radius: 1rem;                     /* 16px cards */
+    --radius-button: 0.75rem;           /* 12px buttons */
+    --radius-chip: 9999px;              /* fully rounded chips */
+
+    /* Spacing scale — 8px grid */
+    --space-xs: 0.5rem;   /* 8px */
+    --space-sm: 1rem;     /* 16px */
+    --space-base: 1.5rem; /* 24px */
+    --space-lg: 2rem;     /* 32px */
+    --space-xl: 3rem;     /* 48px */
+    --space-xxl: 4rem;    /* 64px */
+    --space-xxxl: 6rem;   /* 96px */
+
+    /* Content container width (max-w-content) */
+    --width-content: 72rem;
+
+    /* Shadows — soft only */
+    --shadow-2xs: 0 1px 2px 0 hsl(205 32% 15% / 0.04);
+    --shadow-xs:  0 1px 3px 0 hsl(205 32% 15% / 0.06);
+    --shadow-sm:  0 2px 4px 0 hsl(205 32% 15% / 0.08), 0 1px 2px -1px hsl(205 32% 15% / 0.06);
+    --shadow:     0 2px 8px 0 hsl(205 32% 15% / 0.08), 0 1px 3px -1px hsl(205 32% 15% / 0.06);
+    --shadow-md:  0 4px 12px 0 hsl(205 32% 15% / 0.10), 0 2px 4px -1px hsl(205 32% 15% / 0.06);
+    --shadow-lg:  0 8px 24px 0 hsl(205 32% 15% / 0.10), 0 4px 6px -1px hsl(205 32% 15% / 0.06);
+    --shadow-xl:  0 16px 40px 0 hsl(205 32% 15% / 0.12), 0 8px 10px -1px hsl(205 32% 15% / 0.06);
+    --shadow-2xl: 0 24px 48px 0 hsl(205 32% 15% / 0.16);
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    font-weight: 600;
+  }
+
+  /* Minimum body text size per brand spec */
+  body {
+    font-size: 1rem;
+    min-width: 360px;
+  }
+
+  /* Tabular numbers for prices */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Shared long-form type scale (RUBICON-554). Single source of truth for
+   page titles and rich markdown content; anchored to the site heading range so
+   blog posts match the rest of the customer's site. */
+@layer components {
+  .page-title {
+    font-size: clamp(1.875rem, 2vw + 1rem, 2.25rem);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: normal;
+    color: hsl(var(--foreground));
+  }
+
+  .rich-text {
+    color: hsl(var(--muted-foreground));
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+  /* Defensive: a stray body H1 renders one step below .page-title and is
+     visually distinct from the real page title above it. */
+  .rich-text h1 {
+    font-size: clamp(1.5rem, 1.5vw + 1rem, 1.875rem);
+    font-weight: 700;
+    line-height: 1.3;
+    color: hsl(var(--foreground));
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+  }
+  .rich-text h2 {
+    font-size: clamp(1.5rem, 1.5vw + 1rem, 1.875rem);
+    font-weight: 700;
+    line-height: 1.3;
+    color: hsl(var(--foreground));
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+  }
+  .rich-text h3 {
+    font-size: clamp(1.25rem, 1vw + 0.9rem, 1.5rem);
+    font-weight: 700;
+    color: hsl(var(--foreground));
+    margin-top: 2rem;
+    margin-bottom: 0.75rem;
+  }
+  .rich-text h4 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: hsl(var(--foreground));
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+  }
+  .rich-text p {
+    margin-bottom: 1.25rem;
+  }
+  .rich-text a {
+    color: hsl(var(--primary));
+    text-decoration: underline;
+  }
+  .rich-text ul,
+  .rich-text ol {
+    margin: 1.25rem 0;
+    padding-left: 1.5rem;
+  }
+  .rich-text ul { list-style: disc; }
+  .rich-text ol { list-style: decimal; }
+  .rich-text li { margin-bottom: 0.5rem; }
+  .rich-text blockquote {
+    border-left: 3px solid hsl(var(--primary));
+    padding-left: 1rem;
+    font-style: italic;
+    margin: 1.5rem 0;
+    color: hsl(var(--foreground));
+  }
+  .rich-text code {
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+    background: hsl(var(--muted));
+    padding: 0.15rem 0.35rem;
+    border-radius: 0.25rem;
+  }
+  .rich-text pre {
+    background: hsl(var(--muted));
+    padding: 1rem;
+    border-radius: 0.5rem;
+    overflow-x: auto;
+    margin: 1.5rem 0;
+  }
+  .rich-text pre code {
+    background: transparent;
+    padding: 0;
+  }
+  .rich-text img {
+    border-radius: 0.5rem;
+    margin: 1.5rem 0;
+    max-width: 100%;
+    height: auto;
+  }
+  .rich-text table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+  }
+  .rich-text th,
+  .rich-text td {
+    border: 1px solid hsl(var(--border));
+    padding: 0.5rem 0.75rem;
+    text-align: left;
+  }
+}
+
+/* Custom utility classes */
+@layer utilities {
+  .animate-in {
+    animation-duration: 0.2s;
+    animation-fill-mode: both;
+  }
+
+  .fade-in {
+    animation-name: fadeIn;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}
+
+/* Unless told otherwise, keep it for smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}

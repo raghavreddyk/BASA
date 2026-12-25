@@ -1,0 +1,135 @@
+{
+  "hero": {
+    "headline": "Find a stay in Bengaluru",
+    "subheadline": "PG beds, co-living rooms and studio flats — verified, affordable, available tonight."
+  },
+  "filters": {
+    "locationLabel": "Area",
+    "typeLabel": "Stay type",
+    "priceLabel": "Budget",
+    "locations": [
+      "All Areas",
+      "Koramangala",
+      "Indiranagar",
+      "HSR Layout",
+      "Whitefield",
+      "Electronic City",
+      "Marathahalli",
+      "BTM Layout",
+      "Jayanagar",
+      "Yelahanka"
+    ],
+    "types": [
+      "All Types",
+      "PG Bed",
+      "Co-living",
+      "Studio Flat",
+      "Flat"
+    ],
+    "priceRanges": [
+      "Any Budget",
+      "Under ₹500",
+      "₹500–₹1,000",
+      "₹1,000–₹2,000",
+      "Above ₹2,000"
+    ]
+  },
+  "properties": [
+    {
+      "id": "koramangala-coliving",
+      "name": "Koramangala Co-living Studio",
+      "location": "Koramangala",
+      "type": "Co-living",
+      "pricePerNight": 799,
+      "priceDisplay": "₹799",
+      "tag": "Co-living",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "guests": 1,
+      "rating": "4.9",
+      "reviewCount": 38,
+      "shortDescription": "Private furnished room in a well-maintained co-living house. Wi-Fi, AC, hot water, shared kitchen — 5 min walk to 5th Block.",
+      "slot": "pages/home/property-large"
+    },
+    {
+      "id": "indiranagar-pg-women",
+      "name": "Indiranagar Women's PG",
+      "location": "Indiranagar",
+      "type": "PG Bed",
+      "pricePerNight": 499,
+      "priceDisplay": "₹499",
+      "tag": "Women-only",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "guests": 1,
+      "rating": "4.8",
+      "reviewCount": 61,
+      "shortDescription": "Clean single bed in a women-only PG. Meals included, 24/7 security, 10 min from 100 Feet Road.",
+      "slot": "pages/home/property-hill"
+    },
+    {
+      "id": "hsr-studio-flat",
+      "name": "HSR Layout Studio Flat",
+      "location": "HSR Layout",
+      "type": "Studio Flat",
+      "pricePerNight": 1200,
+      "priceDisplay": "₹1,200",
+      "tag": "Studio Flat",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "guests": 2,
+      "rating": "4.7",
+      "reviewCount": 24,
+      "shortDescription": "Self-contained studio with kitchenette, private bathroom and fast Wi-Fi. Ideal for work trips and exam stays.",
+      "slot": "pages/properties/rajasthan-palace"
+    },
+    {
+      "id": "whitefield-pg-men",
+      "name": "Whitefield Men's PG",
+      "location": "Whitefield",
+      "type": "PG Bed",
+      "pricePerNight": 450,
+      "priceDisplay": "₹450",
+      "tag": "Men-only",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "guests": 1,
+      "rating": "4.6",
+      "reviewCount": 47,
+      "shortDescription": "Affordable PG bed near ITPL. Meals, laundry and housekeeping included. 5 min auto ride to the tech park.",
+      "slot": "pages/properties/kerala-houseboat"
+    },
+    {
+      "id": "btm-coliving-unisex",
+      "name": "BTM Layout Co-living",
+      "location": "BTM Layout",
+      "type": "Co-living",
+      "pricePerNight": 699,
+      "priceDisplay": "₹699",
+      "tag": "Unisex",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "guests": 1,
+      "rating": "4.8",
+      "reviewCount": 33,
+      "shortDescription": "Bright private room in a friendly co-living community. Rooftop terrace, fast internet, 2 min from BTM bus stop.",
+      "slot": "pages/properties/coorg-cottage"
+    },
+    {
+      "id": "electronic-city-flat",
+      "name": "Electronic City 1BHK Flat",
+      "location": "Electronic City",
+      "type": "Flat",
+      "pricePerNight": 1800,
+      "priceDisplay": "₹1,800",
+      "tag": "Flat",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "guests": 2,
+      "rating": "4.9",
+      "reviewCount": 19,
+      "shortDescription": "Fully furnished 1BHK near Infosys and Wipro campuses. Quiet building, covered parking, 24/7 security.",
+      "slot": "pages/properties/manali-chalet"
+    }
+  ]
+}

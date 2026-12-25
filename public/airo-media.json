@@ -1,0 +1,64 @@
+{
+  "pages/home/property-large": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/154947308"
+  },
+  "pages/home/property-heritage": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2205527037"
+  },
+  "pages/home/owner-cta": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2279067569"
+  },
+  "pages/home/hero": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1032464358"
+  },
+  "pages/home/property-hill": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2275023823"
+  },
+  "pages/properties/goa-villa": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2251532014"
+  },
+  "pages/properties/kerala-houseboat": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1183234887"
+  },
+  "pages/properties/rajasthan-palace": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1079781966"
+  },
+  "pages/properties/coorg-cottage": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/590610318"
+  },
+  "pages/properties/manali-chalet": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1360632872"
+  },
+  "pages/properties/pondicherry-villa": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/636367066"
+  },
+  "pages/properties/detail-interior": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2154786653"
+  },
+  "pages/properties/detail-pool": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2246292009"
+  },
+  "logo/horizontal": {
+    "mediaType": "logo",
+    "currentUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/76352b4e-1a76-4fc3-8c26-cae3ca3f4685/session/4cf36a3b-5708-47c7-bf29-a80643e88b4f/horizontal-transparent-916a20dc-7bb4-4bb5-91f5-31c3add40b09/logo-logo.png",
+    "lightSurfaceUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/76352b4e-1a76-4fc3-8c26-cae3ca3f4685/session/4cf36a3b-5708-47c7-bf29-a80643e88b4f/horizontal-transparent-916a20dc-7bb4-4bb5-91f5-31c3add40b09/logo-logo.png"
+  },
+  "logo/favicon": {
+    "mediaType": "logo",
+    "currentUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/76352b4e-1a76-4fc3-8c26-cae3ca3f4685/session/5a26f65c-9b45-473d-be28-d300cc682162/favicon-transparent-f4b0cc06-bdce-4ae3-8c2a-bcf564087ddc/logo-logo.png",
+    "lightSurfaceUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/76352b4e-1a76-4fc3-8c26-cae3ca3f4685/session/5a26f65c-9b45-473d-be28-d300cc682162/favicon-transparent-f4b0cc06-bdce-4ae3-8c2a-bcf564087ddc/logo-logo.png"
+  }
+}

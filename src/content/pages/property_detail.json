@@ -1,0 +1,35 @@
+{
+  "the-dune-house": {
+    "id": "the-dune-house",
+    "name": "The Dune House",
+    "location": "Morjim, North Goa",
+    "type": "Villa",
+    "tag": "Beachfront",
+    "priceDisplay": "₹12,500",
+    "rating": "4.9",
+    "reviewCount": 42,
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "guests": 8,
+    "description": "The Dune House is a sun-drenched beachfront villa perched on the quieter northern shores of Goa. With a private pool, open-air living pavilion, and direct beach access, it's designed for those who want the full Goa experience without the crowds. Every room opens to the sea breeze.",
+    "amenities": [
+      "Private Pool",
+      "Beach Access",
+      "Air Conditioning",
+      "Full Kitchen",
+      "Wi-Fi",
+      "Outdoor Shower",
+      "BBQ Grill",
+      "Caretaker On-site"
+    ],
+    "highlights": [
+      "Steps from Morjim Beach",
+      "Private pool with sun deck",
+      "Open-plan living with sea views",
+      "Sleeps up to 8 guests"
+    ],
+    "heroSlot": "pages/home/property-large",
+    "gallerySlot1": "pages/properties/detail-interior",
+    "gallerySlot2": "pages/properties/detail-pool"
+  }
+}

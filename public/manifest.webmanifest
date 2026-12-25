@@ -1,0 +1,17 @@
+{
+  "name": "BASA (Project Nest) — Verified Short Stays",
+  "short_name": "BASA",
+  "description": "Mobile-first two-sided marketplace for verified short stays in Bengaluru starting at one night.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#0E7C7B",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}

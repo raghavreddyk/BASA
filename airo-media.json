@@ -1,0 +1,447 @@
+{
+  "pages/home/property-large": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "sortOrder": "most_popular",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/154947308",
+    "searchQuery": "beachfront villa Goa India real photo outdoor terrace ocean view",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/522623024",
+      "https://img1.wsimg.com/isteam/getty/182740818",
+      "https://img1.wsimg.com/isteam/getty/1801139191",
+      "https://img1.wsimg.com/isteam/getty/154947309",
+      "https://img1.wsimg.com/isteam/getty/1799309654"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-24T12:42:52.955Z",
+    "lastUpdated": "2026-11-27T15:04:51.813Z",
+    "gettyId": "154947308",
+    "alternativeGettyIds": [
+      "522623024",
+      "182740818",
+      "1801139191",
+      "154947309",
+      "1799309654"
+    ]
+  },
+  "pages/home/property-heritage": {
+    "orientations": "vertical",
+    "graphicalStyles": "photography",
+    "sortOrder": "most_popular",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2205527037",
+    "searchQuery": "heritage haveli Rajasthan India courtyard real photo traditional architecture",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1631212024",
+      "https://img1.wsimg.com/isteam/getty/1211373873",
+      "https://img1.wsimg.com/isteam/getty/1464950915",
+      "https://img1.wsimg.com/isteam/getty/1428038621",
+      "https://img1.wsimg.com/isteam/getty/1464950922"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-24T12:42:53.352Z",
+    "lastUpdated": "2026-11-27T15:05:09.075Z",
+    "gettyId": "2205527037",
+    "alternativeGettyIds": [
+      "1631212024",
+      "1211373873",
+      "1464950915",
+      "1428038621",
+      "1464950922"
+    ]
+  },
+  "pages/home/owner-cta": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "sortOrder": "most_popular",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2279067569",
+    "searchQuery": "modern home exterior India real estate property owner photography natural light",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1402440816",
+      "https://img1.wsimg.com/isteam/getty/1397493702",
+      "https://img1.wsimg.com/isteam/getty/142534063",
+      "https://img1.wsimg.com/isteam/getty/1134301743",
+      "https://img1.wsimg.com/isteam/getty/509191004"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-24T12:42:53.370Z",
+    "lastUpdated": "2026-11-27T15:05:19.338Z",
+    "gettyId": "2279067569",
+    "alternativeGettyIds": [
+      "1402440816",
+      "1397493702",
+      "142534063",
+      "1134301743",
+      "509191004"
+    ]
+  },
+  "pages/home/hero": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "sortOrder": "most_popular",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1032464358",
+    "searchQuery": "luxury private villa swimming pool India tropical garden real photography",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2283249285",
+      "https://img1.wsimg.com/isteam/getty/1177906666",
+      "https://img1.wsimg.com/isteam/getty/1402440816",
+      "https://img1.wsimg.com/isteam/getty/869074120",
+      "https://img1.wsimg.com/isteam/getty/2251532373"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-24T12:42:54.110Z",
+    "lastUpdated": "2026-11-27T15:04:38.679Z",
+    "gettyId": "1032464358",
+    "alternativeGettyIds": [
+      "2283249285",
+      "1177906666",
+      "1402440816",
+      "869074120",
+      "2251532373"
+    ]
+  },
+  "pages/home/property-hill": {
+    "orientations": "vertical",
+    "graphicalStyles": "photography",
+    "sortOrder": "most_popular",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2275023823",
+    "searchQuery": "mountain cottage Himachal Pradesh India misty valley real photo wooden cabin",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1145963595",
+      "https://img1.wsimg.com/isteam/getty/1145882778",
+      "https://img1.wsimg.com/isteam/getty/1435551627",
+      "https://img1.wsimg.com/isteam/getty/1145963552",
+      "https://img1.wsimg.com/isteam/getty/1128926313"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-24T12:42:54.117Z",
+    "lastUpdated": "2026-11-27T15:05:00.301Z",
+    "gettyId": "2275023823",
+    "alternativeGettyIds": [
+      "1145963595",
+      "1145882778",
+      "1435551627",
+      "1145963552",
+      "1128926313"
+    ]
+  },
+  "pages/properties/goa-villa": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "sortOrder": "most_popular",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2251532014",
+    "searchQuery": "Goa villa private pool tropical garden real photography sunny day",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2102598716",
+      "https://img1.wsimg.com/isteam/getty/1194337304",
+      "https://img1.wsimg.com/isteam/getty/2251532373",
+      "https://img1.wsimg.com/isteam/getty/1194337228",
+      "https://img1.wsimg.com/isteam/getty/2251532851"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-24T12:46:32.741Z",
+    "lastUpdated": "2026-11-27T15:05:27.807Z",
+    "gettyId": "2251532014",
+    "alternativeGettyIds": [
+      "2102598716",
+      "1194337304",
+      "2251532373",
+      "1194337228",
+      "2251532851"
+    ]
+  },
+  "pages/properties/kerala-houseboat": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "sortOrder": "most_popular",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1183234887",
+    "searchQuery": "Kerala backwaters houseboat cruise real photo Alleppey natural light water reflection",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1183825951",
+      "https://img1.wsimg.com/isteam/getty/1183234886",
+      "https://img1.wsimg.com/isteam/getty/1183825952",
+      "https://img1.wsimg.com/isteam/getty/1174417420"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-24T12:46:38.222Z",
+    "lastUpdated": "2026-11-27T15:05:39.043Z",
+    "gettyId": "1183234887",
+    "alternativeGettyIds": [
+      "1183825951",
+      "1183234886",
+      "1183825952",
+      "1174417420"
+    ]
+  },
+  "pages/properties/rajasthan-palace": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "sortOrder": "most_popular",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1079781966",
+    "searchQuery": "Rajasthan haveli heritage hotel India architecture",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1216082793",
+      "https://img1.wsimg.com/isteam/getty/2269402684",
+      "https://img1.wsimg.com/isteam/getty/2099159180",
+      "https://img1.wsimg.com/isteam/getty/2099161814",
+      "https://img1.wsimg.com/isteam/getty/2266609136"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-24T12:46:46.956Z",
+    "lastUpdated": "2026-11-27T15:05:54.628Z",
+    "gettyId": "1079781966",
+    "alternativeGettyIds": [
+      "1216082793",
+      "2269402684",
+      "2099159180",
+      "2099161814",
+      "2266609136"
+    ]
+  },
+  "pages/properties/coorg-cottage": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "sortOrder": "most_popular",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/590610318",
+    "searchQuery": "coffee plantation estate Coorg Karnataka India real photo green hills mist",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1354180874",
+      "https://img1.wsimg.com/isteam/getty/1227553239",
+      "https://img1.wsimg.com/isteam/getty/645787814",
+      "https://img1.wsimg.com/isteam/getty/644384102",
+      "https://img1.wsimg.com/isteam/getty/1227553404"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-24T12:46:53.440Z",
+    "lastUpdated": "2026-11-27T15:06:04.215Z",
+    "gettyId": "590610318",
+    "alternativeGettyIds": [
+      "1354180874",
+      "1227553239",
+      "645787814",
+      "644384102",
+      "1227553404"
+    ]
+  },
+  "pages/properties/manali-chalet": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "sortOrder": "most_popular",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1360632872",
+    "searchQuery": "snow mountain chalet Manali Himachal Pradesh India real photo pine forest winter",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1360632822",
+      "https://img1.wsimg.com/isteam/getty/1360632821",
+      "https://img1.wsimg.com/isteam/getty/1360632871",
+      "https://img1.wsimg.com/isteam/getty/1360631876",
+      "https://img1.wsimg.com/isteam/getty/1360631861"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-24T12:46:59.187Z",
+    "lastUpdated": "2026-11-27T15:06:13.664Z",
+    "gettyId": "1360632872",
+    "alternativeGettyIds": [
+      "1360632822",
+      "1360632821",
+      "1360632871",
+      "1360631876",
+      "1360631861"
+    ]
+  },
+  "pages/properties/pondicherry-villa": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "sortOrder": "most_popular",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/636367066",
+    "searchQuery": "French colonial villa Pondicherry India real photo white facade courtyard",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/971436930",
+      "https://img1.wsimg.com/isteam/getty/1142276598",
+      "https://img1.wsimg.com/isteam/getty/971437224",
+      "https://img1.wsimg.com/isteam/getty/1148229425",
+      "https://img1.wsimg.com/isteam/getty/971437218"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-24T12:47:06.265Z",
+    "lastUpdated": "2026-11-27T15:06:49.646Z",
+    "gettyId": "636367066",
+    "alternativeGettyIds": [
+      "971436930",
+      "1142276598",
+      "971437224",
+      "1148229425",
+      "971437218"
+    ]
+  },
+  "pages/properties/detail-interior": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "sortOrder": "most_popular",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2154786653",
+    "searchQuery": "luxury villa bedroom interior India natural light real photo wooden furniture",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/621385018",
+      "https://img1.wsimg.com/isteam/getty/893313380",
+      "https://img1.wsimg.com/isteam/getty/1390233984",
+      "https://img1.wsimg.com/isteam/getty/637327310",
+      "https://img1.wsimg.com/isteam/getty/1392992509"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-24T12:47:13.684Z",
+    "lastUpdated": "2026-11-27T15:06:23.983Z",
+    "gettyId": "2154786653",
+    "alternativeGettyIds": [
+      "621385018",
+      "893313380",
+      "1390233984",
+      "637327310",
+      "1392992509"
+    ]
+  },
+  "pages/properties/detail-pool": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "sortOrder": "most_popular",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2246292009",
+    "searchQuery": "private infinity pool villa India tropical real photo blue water palm trees",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2257517150",
+      "https://img1.wsimg.com/isteam/getty/862506184",
+      "https://img1.wsimg.com/isteam/getty/2257517142",
+      "https://img1.wsimg.com/isteam/getty/862503996",
+      "https://img1.wsimg.com/isteam/getty/1095347368"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-24T12:47:21.859Z",
+    "lastUpdated": "2026-11-27T15:06:38.996Z",
+    "gettyId": "2246292009",
+    "alternativeGettyIds": [
+      "2257517150",
+      "862506184",
+      "2257517142",
+      "862503996",
+      "1095347368"
+    ]
+  },
+  "logo/horizontal": {
+    "mediaType": "logo",
+    "currentUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/76352b4e-1a76-4fc3-8c26-cae3ca3f4685/session/4cf36a3b-5708-47c7-bf29-a80643e88b4f/horizontal-transparent-916a20dc-7bb4-4bb5-91f5-31c3add40b09/logo-logo.png",
+    "searchQuery": "A refined, minimal logo for Basa Stays — a short-term rental platform for India.",
+    "alternatives": [],
+    "solidUrlMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/76352b4e-1a76-4fc3-8c26-cae3ca3f4685/session/4cf36a3b-5708-47c7-bf29-a80643e88b4f/horizontal-transparent-916a20dc-7bb4-4bb5-91f5-31c3add40b09/logo-logo.png": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/76352b4e-1a76-4fc3-8c26-cae3ca3f4685/session/4cf36a3b-5708-47c7-bf29-a80643e88b4f/horizontal-original-916a20dc-7bb4-4bb5-91f5-31c3add40b09/logo-logo.png"
+    },
+    "mockupUrlMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/76352b4e-1a76-4fc3-8c26-cae3ca3f4685/session/4cf36a3b-5708-47c7-bf29-a80643e88b4f/horizontal-transparent-916a20dc-7bb4-4bb5-91f5-31c3add40b09/logo-logo.png": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/76352b4e-1a76-4fc3-8c26-cae3ca3f4685/session/4cf36a3b-5708-47c7-bf29-a80643e88b4f/horizontal-transparent-916a20dc-7bb4-4bb5-91f5-31c3add40b09/logo-logo.png"
+    },
+    "landscapeMockupUrlMap": {},
+    "logoSourceMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/76352b4e-1a76-4fc3-8c26-cae3ca3f4685/session/4cf36a3b-5708-47c7-bf29-a80643e88b4f/horizontal-transparent-916a20dc-7bb4-4bb5-91f5-31c3add40b09/logo-logo.png": {
+        "sessionId": "4cf36a3b-5708-47c7-bf29-a80643e88b4f",
+        "logoId": "916a20dc-7bb4-4bb5-91f5-31c3add40b09",
+        "groupId": "18a19316-5dd7-421f-a7f0-85dc9d0f7853"
+      }
+    },
+    "productMockupsMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/76352b4e-1a76-4fc3-8c26-cae3ca3f4685/session/4cf36a3b-5708-47c7-bf29-a80643e88b4f/horizontal-transparent-916a20dc-7bb4-4bb5-91f5-31c3add40b09/logo-logo.png": [
+        {
+          "type": "mug",
+          "label": "Mug",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/76352b4e-1a76-4fc3-8c26-cae3ca3f4685/session/4cf36a3b-5708-47c7-bf29-a80643e88b4f/horizontal-mockup-mug-916a20dc-7bb4-4bb5-91f5-31c3add40b09/logo-logo.png"
+        },
+        {
+          "type": "card",
+          "label": "Business Card",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/76352b4e-1a76-4fc3-8c26-cae3ca3f4685/session/4cf36a3b-5708-47c7-bf29-a80643e88b4f/horizontal-mockup-card-916a20dc-7bb4-4bb5-91f5-31c3add40b09/logo-logo.png"
+        },
+        {
+          "type": "tshirt",
+          "label": "T-Shirt",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/76352b4e-1a76-4fc3-8c26-cae3ca3f4685/session/4cf36a3b-5708-47c7-bf29-a80643e88b4f/horizontal-mockup-tshirt-916a20dc-7bb4-4bb5-91f5-31c3add40b09/logo-logo.png"
+        },
+        {
+          "type": "box",
+          "label": "Packaging",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/76352b4e-1a76-4fc3-8c26-cae3ca3f4685/session/4cf36a3b-5708-47c7-bf29-a80643e88b4f/horizontal-mockup-box-916a20dc-7bb4-4bb5-91f5-31c3add40b09/logo-logo.png"
+        }
+      ]
+    },
+    "productMockups": [
+      {
+        "type": "mug",
+        "label": "Mug",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/76352b4e-1a76-4fc3-8c26-cae3ca3f4685/session/4cf36a3b-5708-47c7-bf29-a80643e88b4f/horizontal-mockup-mug-916a20dc-7bb4-4bb5-91f5-31c3add40b09/logo-logo.png"
+      },
+      {
+        "type": "card",
+        "label": "Business Card",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/76352b4e-1a76-4fc3-8c26-cae3ca3f4685/session/4cf36a3b-5708-47c7-bf29-a80643e88b4f/horizontal-mockup-card-916a20dc-7bb4-4bb5-91f5-31c3add40b09/logo-logo.png"
+      },
+      {
+        "type": "tshirt",
+        "label": "T-Shirt",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/76352b4e-1a76-4fc3-8c26-cae3ca3f4685/session/4cf36a3b-5708-47c7-bf29-a80643e88b4f/horizontal-mockup-tshirt-916a20dc-7bb4-4bb5-91f5-31c3add40b09/logo-logo.png"
+      },
+      {
+        "type": "box",
+        "label": "Packaging",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/76352b4e-1a76-4fc3-8c26-cae3ca3f4685/session/4cf36a3b-5708-47c7-bf29-a80643e88b4f/horizontal-mockup-box-916a20dc-7bb4-4bb5-91f5-31c3add40b09/logo-logo.png"
+      }
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-24T13:00:53.715Z",
+    "lastUpdated": "2026-11-24T13:01:18.904Z",
+    "surfaceMode": "light",
+    "generatedForSurfaceColor": "#f5efe0",
+    "lightSurfaceUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/76352b4e-1a76-4fc3-8c26-cae3ca3f4685/session/4cf36a3b-5708-47c7-bf29-a80643e88b4f/horizontal-transparent-916a20dc-7bb4-4bb5-91f5-31c3add40b09/logo-logo.png",
+    "logoGroupId": "18a19316-5dd7-421f-a7f0-85dc9d0f7853"
+  },
+  "logo/favicon": {
+    "mediaType": "logo",
+    "currentUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/76352b4e-1a76-4fc3-8c26-cae3ca3f4685/session/5a26f65c-9b45-473d-be28-d300cc682162/favicon-transparent-f4b0cc06-bdce-4ae3-8c2a-bcf564087ddc/logo-logo.png",
+    "searchQuery": "favicon",
+    "alternatives": [],
+    "logoSourceMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/76352b4e-1a76-4fc3-8c26-cae3ca3f4685/session/5a26f65c-9b45-473d-be28-d300cc682162/favicon-transparent-f4b0cc06-bdce-4ae3-8c2a-bcf564087ddc/logo-logo.png": {
+        "sessionId": "5a26f65c-9b45-473d-be28-d300cc682162",
+        "logoId": "f4b0cc06-bdce-4ae3-8c2a-bcf564087ddc",
+        "groupId": "18a19316-5dd7-421f-a7f0-85dc9d0f7853"
+      }
+    },
+    "logoGroupId": "18a19316-5dd7-421f-a7f0-85dc9d0f7853",
+    "solidUrlMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/76352b4e-1a76-4fc3-8c26-cae3ca3f4685/session/5a26f65c-9b45-473d-be28-d300cc682162/favicon-transparent-f4b0cc06-bdce-4ae3-8c2a-bcf564087ddc/logo-logo.png": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/76352b4e-1a76-4fc3-8c26-cae3ca3f4685/session/5a26f65c-9b45-473d-be28-d300cc682162/favicon-original-f4b0cc06-bdce-4ae3-8c2a-bcf564087ddc/logo-logo.png"
+    },
+    "userModified": false,
+    "createdAt": "2026-11-24T13:01:06.776Z",
+    "lastUpdated": "2026-11-24T13:01:18.990Z",
+    "surfaceMode": "light",
+    "generatedForSurfaceColor": "#f5efe0",
+    "lightSurfaceUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/76352b4e-1a76-4fc3-8c26-cae3ca3f4685/session/5a26f65c-9b45-473d-be28-d300cc682162/favicon-transparent-f4b0cc06-bdce-4ae3-8c2a-bcf564087ddc/logo-logo.png"
+  }
+}

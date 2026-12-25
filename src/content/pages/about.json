@@ -1,0 +1,90 @@
+{
+  "hero": {
+    "eyebrow": "Our story",
+    "headline": "Built for people who just need a clean place to sleep.",
+    "subheadline": "BASA started because finding a safe, affordable bed in Bengaluru for one night shouldn't take three days of WhatsApp messages and a broker's commission."
+  },
+  "story": {
+    "heading": "Why we built this",
+    "paragraphs": [
+      "In 2023, a friend flew into Bengaluru for a two-day interview. Every hotel was either too expensive or too far. Every PG wanted a month's deposit. She ended up sleeping on a colleague's couch.",
+      "That shouldn't happen. Bengaluru has thousands of PGs and co-living houses with empty beds on any given night. Travelers, exam takers, interview candidates and people on short work trips need exactly those beds — for one night, two nights, a week.",
+      "BASA connects them. We verify every host, photograph every space, and make sure the price you see is the price you pay. No broker. No deposit drama. No surprises at check-in."
+    ]
+  },
+  "values": [
+    {
+      "id": "v1",
+      "title": "Safety first",
+      "description": "Every host is ID-verified. Every listing is photographed in person. Women-only, men-only and unisex options are clearly labelled — no ambiguity."
+    },
+    {
+      "id": "v2",
+      "title": "Honest pricing",
+      "description": "The price per night is the price per night. We show the full amount — including any service fee — before you confirm. No surprises at checkout."
+    },
+    {
+      "id": "v3",
+      "title": "Local first",
+      "description": "We start in Bengaluru because we know it. Every neighbourhood, every commute, every area that matters to someone arriving for an interview or a project."
+    },
+    {
+      "id": "v4",
+      "title": "Hosts are partners",
+      "description": "PG owners and co-living hosts have empty beds that cost them money. We help them fill those beds with verified guests — and pay out instantly after check-in."
+    }
+  ],
+  "stats": [
+    {
+      "id": "s1",
+      "value": "500+",
+      "label": "Verified beds"
+    },
+    {
+      "id": "s2",
+      "value": "₹399",
+      "label": "Stays from per night"
+    },
+    {
+      "id": "s3",
+      "value": "12+",
+      "label": "Bengaluru neighbourhoods"
+    },
+    {
+      "id": "s4",
+      "value": "1 night",
+      "label": "Minimum stay"
+    }
+  ],
+  "team": [
+    {
+      "id": "t1",
+      "name": "Priya Nair",
+      "role": "Co-founder & CEO",
+      "initials": "PN",
+      "bio": "Former product manager at a Bengaluru proptech startup. Moved cities 11 times in 8 years and got tired of the broker system."
+    },
+    {
+      "id": "t2",
+      "name": "Arjun Shetty",
+      "role": "Co-founder & CTO",
+      "initials": "AS",
+      "bio": "Full-stack engineer who built the first version of BASA in a weekend after his cousin's interview-trip nightmare."
+    },
+    {
+      "id": "t3",
+      "name": "Meera Krishnan",
+      "role": "Head of Host Operations",
+      "initials": "MK",
+      "bio": "Spent 5 years managing PG properties in Koramangala. Knows every pain point on both sides of the booking."
+    }
+  ],
+  "cta": {
+    "headline": "Find a bed tonight or list your space",
+    "subheadline": "Whether you need somewhere to stay or have empty beds to fill — BASA is for you.",
+    "primaryText": "Browse stays",
+    "primaryHref": "/properties",
+    "secondaryText": "List your space",
+    "secondaryHref": "/list-your-property"
+  }
+}

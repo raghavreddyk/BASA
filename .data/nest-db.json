@@ -1,0 +1,2090 @@
+{
+  "users": [
+    {
+      "id": "u-guest-f",
+      "name": "Ananya Rao",
+      "phone": "+919845011223",
+      "verified": true,
+      "kycProviderRef": "DIGI-KYC-90481A",
+      "kycLast4": "4821",
+      "verifiedAttribute": "female",
+      "professionalProfileUrl": "https://linkedin.com/in/ananya-rao-blr",
+      "roles": [
+        "guest"
+      ],
+      "trustScore": 93,
+      "completedStays": 4,
+      "onTimeStreak": 4,
+      "guestRating": 4.9,
+      "guestReviewCount": 4,
+      "suspended": false,
+      "deviceId": "dev-ananya-01",
+      "createdAt": "2026-09-12T08:00:00.000Z"
+    },
+    {
+      "id": "u-guest-m",
+      "name": "Karthik Menon",
+      "phone": "+919845022334",
+      "verified": true,
+      "kycProviderRef": "DIGI-KYC-77214B",
+      "kycLast4": "7319",
+      "verifiedAttribute": "male",
+      "professionalProfileUrl": "https://linkedin.com/in/karthik-menon",
+      "roles": [
+        "guest"
+      ],
+      "trustScore": 78,
+      "completedStays": 2,
+      "onTimeStreak": 2,
+      "guestRating": 4.7,
+      "guestReviewCount": 2,
+      "suspended": false,
+      "deviceId": "dev-karthik-02",
+      "createdAt": "2026-10-01T10:00:00.000Z"
+    },
+    {
+      "id": "u-guest-unverified",
+      "name": "Rohan Das",
+      "phone": "+919845033445",
+      "verified": true,
+      "kycProviderRef": "DIGI-KYC-EGOGKJ",
+      "kycLast4": "3333",
+      "verifiedAttribute": "male",
+      "professionalProfileUrl": null,
+      "roles": [
+        "guest"
+      ],
+      "trustScore": 40,
+      "completedStays": 0,
+      "onTimeStreak": 0,
+      "guestRating": 0,
+      "guestReviewCount": 0,
+      "suspended": false,
+      "deviceId": "dev-rohan-03",
+      "createdAt": "2026-11-28T11:00:00.000Z"
+    },
+    {
+      "id": "u-host",
+      "name": "Priya Nair",
+      "phone": "+919845044556",
+      "verified": true,
+      "kycProviderRef": "DIGI-KYC-55102C",
+      "kycLast4": "9104",
+      "verifiedAttribute": "female",
+      "professionalProfileUrl": "https://linkedin.com/in/priya-nair-stays",
+      "roles": [
+        "host",
+        "guest"
+      ],
+      "trustScore": 96,
+      "completedStays": 12,
+      "onTimeStreak": 8,
+      "guestRating": 4.9,
+      "guestReviewCount": 14,
+      "suspended": false,
+      "deviceId": "dev-priya-04",
+      "createdAt": "2026-08-05T09:30:00.000Z"
+    },
+    {
+      "id": "u-approver",
+      "name": "Suresh Kulkarni",
+      "phone": "+919845055667",
+      "verified": true,
+      "kycProviderRef": "DIGI-KYC-33819D",
+      "kycLast4": "2055",
+      "verifiedAttribute": "male",
+      "professionalProfileUrl": null,
+      "roles": [
+        "approver",
+        "host"
+      ],
+      "trustScore": 84,
+      "completedStays": 6,
+      "onTimeStreak": 5,
+      "guestRating": 4.8,
+      "guestReviewCount": 6,
+      "suspended": false,
+      "deviceId": "dev-suresh-05",
+      "createdAt": "2026-08-18T12:00:00.000Z"
+    },
+    {
+      "id": "u-cooccupant",
+      "name": "Meera Krishnan",
+      "phone": "+919845066778",
+      "verified": true,
+      "kycProviderRef": "DIGI-KYC-61928E",
+      "kycLast4": "6640",
+      "verifiedAttribute": "female",
+      "professionalProfileUrl": null,
+      "roles": [
+        "cooccupant",
+        "guest"
+      ],
+      "trustScore": 76,
+      "completedStays": 3,
+      "onTimeStreak": 3,
+      "guestRating": 4.8,
+      "guestReviewCount": 3,
+      "suspended": false,
+      "deviceId": "dev-meera-06",
+      "createdAt": "2026-09-20T14:00:00.000Z"
+    },
+    {
+      "id": "u-verifier",
+      "name": "Ramesh Gowda",
+      "phone": "+919845077889",
+      "verified": true,
+      "kycProviderRef": "DIGI-KYC-19402F",
+      "kycLast4": "3318",
+      "verifiedAttribute": "male",
+      "professionalProfileUrl": null,
+      "roles": [
+        "verifier"
+      ],
+      "trustScore": 88,
+      "completedStays": 8,
+      "onTimeStreak": 8,
+      "guestRating": 4.9,
+      "guestReviewCount": 5,
+      "suspended": false,
+      "deviceId": "dev-ramesh-07",
+      "createdAt": "2026-08-01T08:00:00.000Z"
+    },
+    {
+      "id": "u-admin",
+      "name": "Raghavendra Admin",
+      "phone": "+919845099999",
+      "verified": true,
+      "kycProviderRef": "DIGI-KYC-ADMIN01",
+      "kycLast4": "9901",
+      "verifiedAttribute": "male",
+      "professionalProfileUrl": "https://linkedin.com/in/project-nest-ops",
+      "roles": [
+        "admin",
+        "guest"
+      ],
+      "trustScore": 100,
+      "completedStays": 10,
+      "onTimeStreak": 10,
+      "guestRating": 5,
+      "guestReviewCount": 10,
+      "suspended": false,
+      "deviceId": "dev-admin-08",
+      "admin2faEnabled": true,
+      "createdAt": "2026-07-01T08:00:00.000Z"
+    },
+    {
+      "id": "u-mx569g0c-f0z9",
+      "name": "hio",
+      "phone": "7097069543",
+      "verified": true,
+      "kycProviderRef": "DIGI-KYC-X79UBW",
+      "kycLast4": "4256",
+      "verifiedAttribute": "female",
+      "professionalProfileUrl": null,
+      "roles": [
+        "guest"
+      ],
+      "trustScore": 40,
+      "completedStays": 0,
+      "onTimeStreak": 0,
+      "guestRating": 0,
+      "guestReviewCount": 0,
+      "suspended": true,
+      "deviceId": "dev-u8yad5q5",
+      "admin2faEnabled": false,
+      "createdAt": "2026-12-01T20:51:16.428Z"
+    },
+    {
+      "id": "u-mx62z339-wbad",
+      "name": "Raghavendra Reddy k",
+      "phone": "757857987987",
+      "verified": true,
+      "kycProviderRef": "DIGI-KYC-8NUE5Q",
+      "kycLast4": "4566",
+      "verifiedAttribute": "male",
+      "professionalProfileUrl": null,
+      "roles": [
+        "admin",
+        "guest"
+      ],
+      "trustScore": 40,
+      "completedStays": 0,
+      "onTimeStreak": 0,
+      "guestRating": 0,
+      "guestReviewCount": 0,
+      "suspended": false,
+      "deviceId": "dev-3zvr12vy",
+      "admin2faEnabled": true,
+      "createdAt": "2026-12-02T12:07:00.453Z"
+    },
+    {
+      "id": "u-mx63ar6s-a170",
+      "name": "uyssdtifyt",
+      "phone": "6578234686239",
+      "verified": true,
+      "kycProviderRef": "DIGI-KYC-BCJYJ2",
+      "kycLast4": "4532",
+      "verifiedAttribute": "male",
+      "professionalProfileUrl": null,
+      "roles": [
+        "host",
+        "guest"
+      ],
+      "trustScore": 40,
+      "completedStays": 0,
+      "onTimeStreak": 0,
+      "guestRating": 0,
+      "guestReviewCount": 0,
+      "suspended": false,
+      "deviceId": "dev-3zvr12vy",
+      "admin2faEnabled": false,
+      "createdAt": "2026-12-02T12:16:04.900Z"
+    }
+  ],
+  "listings": [
+    {
+      "id": "koramangala-coliving",
+      "hostId": "u-host",
+      "hostName": "Priya Nair",
+      "type": "Co-living",
+      "area": "Koramangala",
+      "title": "Koramangala Co-living Studio",
+      "description": "Private furnished room in a well-maintained co-living house 5 min walk from 5th Block. High-speed fiber Wi-Fi, AC, freshly laundered linen, and biometric gate access.",
+      "pricePerNight": 799,
+      "minNights": 1,
+      "audienceRule": "unrestricted",
+      "hostIsOccupant": false,
+      "amenities": [
+        "Wi-Fi",
+        "Air Conditioning",
+        "Linen Provided",
+        "Hot Water",
+        "Shared Kitchen",
+        "24/7 Security",
+        "Work Desk"
+      ],
+      "linenProvided": true,
+      "media": [
+        {
+          "id": "krm-room",
+          "kind": "room",
+          "url": "/airo-assets/images/pages/home/property-large",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:15:00.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "Koramangala",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        },
+        {
+          "id": "krm-washroom",
+          "kind": "washroom",
+          "url": "/airo-assets/images/pages/properties/detail-interior",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:16:12.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "Koramangala",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        },
+        {
+          "id": "krm-entrance",
+          "kind": "entrance",
+          "url": "/airo-assets/images/pages/properties/detail-pool",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:17:05.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "Koramangala",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        },
+        {
+          "id": "krm-pan",
+          "kind": "pan_clip",
+          "url": "/airo-assets/images/pages/home/property-large",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:18:00.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "Koramangala",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        }
+      ],
+      "requiresApprover": true,
+      "approverId": "u-approver",
+      "approverApproved": true,
+      "cooccupantId": "u-cooccupant",
+      "status": "active",
+      "rating": 4.9,
+      "reviewCount": 38,
+      "hostTrustScore": 96,
+      "hostCompletedStays": 12,
+      "linenReadyForNextStay": true,
+      "checkInInstructions": "Enter Gate B via biometric code #4491, meet on-site verifier Ramesh at reception desk. Wi-Fi: BASA_5G / NestStay26.",
+      "houseRules": [
+        "Quiet hours after 10:30 PM",
+        "No smoking indoors",
+        "Live selfie check-in mandatory at gate"
+      ],
+      "createdAt": "2026-09-01T09:00:00.000Z"
+    },
+    {
+      "id": "indiranagar-pg-women",
+      "hostId": "u-host",
+      "hostName": "Priya Nair",
+      "type": "PG Bed",
+      "area": "Indiranagar",
+      "title": "Indiranagar Women's PG",
+      "description": "Clean single bed in a verified women-only PG. Homestyle breakfast and dinner included, 24/7 warden & CCTV security, 10 min walk from 100 Feet Road Metro.",
+      "pricePerNight": 499,
+      "minNights": 1,
+      "audienceRule": "women_only",
+      "hostIsOccupant": true,
+      "amenities": [
+        "Wi-Fi",
+        "Linen Provided",
+        "Meals Included",
+        "Hot Water",
+        "24/7 Security",
+        "CCTV",
+        "Laundry"
+      ],
+      "linenProvided": true,
+      "media": [
+        {
+          "id": "ind-room",
+          "kind": "room",
+          "url": "/airo-assets/images/pages/home/property-hill",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:15:00.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "Indiranagar",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        },
+        {
+          "id": "ind-washroom",
+          "kind": "washroom",
+          "url": "/airo-assets/images/pages/properties/detail-interior",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:16:12.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "Indiranagar",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        },
+        {
+          "id": "ind-entrance",
+          "kind": "entrance",
+          "url": "/airo-assets/images/pages/properties/detail-pool",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:17:05.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "Indiranagar",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        },
+        {
+          "id": "ind-pan",
+          "kind": "pan_clip",
+          "url": "/airo-assets/images/pages/home/property-hill",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:18:00.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "Indiranagar",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        }
+      ],
+      "requiresApprover": true,
+      "approverId": "u-approver",
+      "approverApproved": true,
+      "cooccupantId": "u-cooccupant",
+      "status": "active",
+      "rating": 4.8,
+      "reviewCount": 61,
+      "hostTrustScore": 96,
+      "hostCompletedStays": 12,
+      "linenReadyForNextStay": true,
+      "checkInInstructions": "Ring bell at 12th Main Violet Gate. Warden checks verified ID badge and hands over Room 204 key + fresh linen pack.",
+      "houseRules": [
+        "Verified women guests only",
+        "Gate biometric check-in required",
+        "No unregistered visitors"
+      ],
+      "createdAt": "2026-08-20T09:00:00.000Z"
+    },
+    {
+      "id": "hsr-studio-flat",
+      "hostId": "u-host",
+      "hostName": "Priya Nair",
+      "type": "Studio Flat",
+      "area": "HSR Layout",
+      "title": "HSR Layout Studio Flat",
+      "description": "Self-contained studio with kitchenette, dedicated work desk, private bathroom and 200 Mbps Wi-Fi. Ideal for startup founders, interviews and exam stays.",
+      "pricePerNight": 1200,
+      "minNights": 2,
+      "audienceRule": "unrestricted",
+      "hostIsOccupant": false,
+      "amenities": [
+        "Wi-Fi",
+        "Air Conditioning",
+        "Linen Provided",
+        "Hot Water",
+        "Power Backup",
+        "Work Desk",
+        "Covered Parking"
+      ],
+      "linenProvided": true,
+      "media": [
+        {
+          "id": "hsr-room",
+          "kind": "room",
+          "url": "/airo-assets/images/pages/properties/rajasthan-palace",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:15:00.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "HSR Layout",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        },
+        {
+          "id": "hsr-washroom",
+          "kind": "washroom",
+          "url": "/airo-assets/images/pages/properties/detail-interior",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:16:12.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "HSR Layout",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        },
+        {
+          "id": "hsr-entrance",
+          "kind": "entrance",
+          "url": "/airo-assets/images/pages/properties/detail-pool",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:17:05.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "HSR Layout",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        },
+        {
+          "id": "hsr-pan",
+          "kind": "pan_clip",
+          "url": "/airo-assets/images/pages/properties/rajasthan-palace",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:18:00.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "HSR Layout",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        }
+      ],
+      "requiresApprover": false,
+      "approverId": null,
+      "approverApproved": true,
+      "cooccupantId": null,
+      "status": "active",
+      "rating": 4.8,
+      "reviewCount": 24,
+      "hostTrustScore": 96,
+      "hostCompletedStays": 12,
+      "linenReadyForNextStay": true,
+      "checkInInstructions": "Smart lock keypad on Floor 3, Flat 302. Temporary PIN sent 1 hour before arrival.",
+      "houseRules": [
+        "Check-out by 11:00 AM sharp",
+        "Leave keys in lobby dropbox",
+        "No parties"
+      ],
+      "createdAt": "2026-09-10T09:00:00.000Z"
+    },
+    {
+      "id": "whitefield-pg-men",
+      "hostId": "u-approver",
+      "hostName": "Suresh Kulkarni",
+      "type": "PG Bed",
+      "area": "Whitefield",
+      "title": "Whitefield Men's PG",
+      "description": "Verified men-only PG bed 5 minutes from ITPL & Hope Farm Metro. Daily meals, laundry, power backup and dedicated study lounge included.",
+      "pricePerNight": 450,
+      "minNights": 1,
+      "audienceRule": "men_only",
+      "hostIsOccupant": true,
+      "amenities": [
+        "Wi-Fi",
+        "Linen Provided",
+        "Meals Included",
+        "Power Backup",
+        "Laundry",
+        "24/7 Security"
+      ],
+      "linenProvided": true,
+      "media": [
+        {
+          "id": "wtf-room",
+          "kind": "room",
+          "url": "/airo-assets/images/pages/properties/kerala-houseboat",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:15:00.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "Whitefield",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        },
+        {
+          "id": "wtf-washroom",
+          "kind": "washroom",
+          "url": "/airo-assets/images/pages/properties/detail-interior",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:16:12.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "Whitefield",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        },
+        {
+          "id": "wtf-entrance",
+          "kind": "entrance",
+          "url": "/airo-assets/images/pages/properties/detail-pool",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:17:05.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "Whitefield",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        },
+        {
+          "id": "wtf-pan",
+          "kind": "pan_clip",
+          "url": "/airo-assets/images/pages/properties/kerala-houseboat",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:18:00.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "Whitefield",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        }
+      ],
+      "requiresApprover": false,
+      "approverId": null,
+      "approverApproved": true,
+      "cooccupantId": null,
+      "status": "active",
+      "rating": 4.6,
+      "reviewCount": 47,
+      "hostTrustScore": 84,
+      "hostCompletedStays": 6,
+      "linenReadyForNextStay": true,
+      "checkInInstructions": "Show booking pass to gate security at ITPL Main Rd Block C. Linen kit ready at counter.",
+      "houseRules": [
+        "Verified men guests only",
+        "Check-out before 11:00 AM"
+      ],
+      "createdAt": "2026-09-14T09:00:00.000Z"
+    },
+    {
+      "id": "btm-coliving-unisex",
+      "hostId": "u-host",
+      "hostName": "Priya Nair",
+      "type": "Co-living",
+      "area": "BTM Layout",
+      "title": "BTM Layout Co-living",
+      "description": "Bright private room in a friendly co-living community. Rooftop terrace, fast internet, 2 min walk from BTM Stage 2 bus stop.",
+      "pricePerNight": 699,
+      "minNights": 1,
+      "audienceRule": "unrestricted",
+      "hostIsOccupant": false,
+      "amenities": [
+        "Wi-Fi",
+        "Air Conditioning",
+        "Linen Provided",
+        "Shared Kitchen",
+        "CCTV",
+        "Work Desk"
+      ],
+      "linenProvided": true,
+      "media": [
+        {
+          "id": "btm-room",
+          "kind": "room",
+          "url": "/airo-assets/images/pages/properties/coorg-cottage",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:15:00.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "BTM Layout",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        },
+        {
+          "id": "btm-washroom",
+          "kind": "washroom",
+          "url": "/airo-assets/images/pages/properties/detail-interior",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:16:12.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "BTM Layout",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        },
+        {
+          "id": "btm-entrance",
+          "kind": "entrance",
+          "url": "/airo-assets/images/pages/properties/detail-pool",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:17:05.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "BTM Layout",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        },
+        {
+          "id": "btm-pan",
+          "kind": "pan_clip",
+          "url": "/airo-assets/images/pages/properties/coorg-cottage",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:18:00.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "BTM Layout",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        }
+      ],
+      "requiresApprover": true,
+      "approverId": "u-approver",
+      "approverApproved": true,
+      "cooccupantId": null,
+      "status": "active",
+      "rating": 4.8,
+      "reviewCount": 33,
+      "hostTrustScore": 96,
+      "hostCompletedStays": 12,
+      "linenReadyForNextStay": true,
+      "checkInInstructions": "Front lobby manned 24x7. Present your BASA check-in selfie confirmation.",
+      "houseRules": [
+        "Quiet hours 11 PM – 7 AM",
+        "Keep shared kitchen tidy"
+      ],
+      "createdAt": "2026-09-18T09:00:00.000Z"
+    },
+    {
+      "id": "electronic-city-flat",
+      "hostId": "u-approver",
+      "hostName": "Suresh Kulkarni",
+      "type": "Flat",
+      "area": "Electronic City",
+      "title": "Electronic City 1BHK Flat",
+      "description": "Brand-new furnished 1BHK near Infosys and Wipro campuses. Quiet residential building with covered parking and 24/7 security.",
+      "pricePerNight": 1800,
+      "minNights": 2,
+      "audienceRule": "unrestricted",
+      "hostIsOccupant": false,
+      "amenities": [
+        "Wi-Fi",
+        "Air Conditioning",
+        "Linen Provided",
+        "Power Backup",
+        "Covered Parking",
+        "24/7 Security"
+      ],
+      "linenProvided": true,
+      "media": [
+        {
+          "id": "ecity-room",
+          "kind": "room",
+          "url": "/airo-assets/images/pages/properties/manali-chalet",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:15:00.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "Electronic City",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        },
+        {
+          "id": "ecity-washroom",
+          "kind": "washroom",
+          "url": "/airo-assets/images/pages/properties/detail-interior",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:16:12.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "Electronic City",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        },
+        {
+          "id": "ecity-entrance",
+          "kind": "entrance",
+          "url": "/airo-assets/images/pages/properties/detail-pool",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:17:05.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "Electronic City",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        },
+        {
+          "id": "ecity-pan",
+          "kind": "pan_clip",
+          "url": "/airo-assets/images/pages/properties/manali-chalet",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:18:00.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "Electronic City",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        }
+      ],
+      "requiresApprover": false,
+      "approverId": null,
+      "approverApproved": true,
+      "cooccupantId": null,
+      "status": "active",
+      "rating": 0,
+      "reviewCount": 0,
+      "hostTrustScore": 84,
+      "hostCompletedStays": 1,
+      "linenReadyForNextStay": true,
+      "checkInInstructions": "Collect access card from Tower A reception desk with your booking ID.",
+      "houseRules": [
+        "No smoking",
+        "Check-out by 11:00 AM"
+      ],
+      "createdAt": "2026-11-29T09:00:00.000Z"
+    },
+    {
+      "id": "jayanagar-women-suite",
+      "hostId": "u-host",
+      "hostName": "Priya Nair",
+      "type": "Co-living",
+      "area": "Jayanagar",
+      "title": "Jayanagar 4th Block Women Suite",
+      "description": "Tree-lined street private suite in a heritage bungalow. Pending property approver sign-off before going live.",
+      "pricePerNight": 899,
+      "minNights": 1,
+      "audienceRule": "women_only",
+      "hostIsOccupant": true,
+      "amenities": [
+        "Wi-Fi",
+        "Air Conditioning",
+        "Linen Provided",
+        "Hot Water",
+        "24/7 Security"
+      ],
+      "linenProvided": true,
+      "media": [
+        {
+          "id": "jay-room",
+          "kind": "room",
+          "url": "/airo-assets/images/pages/properties/goa-villa",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:15:00.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "Jayanagar",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        },
+        {
+          "id": "jay-washroom",
+          "kind": "washroom",
+          "url": "/airo-assets/images/pages/properties/detail-interior",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:16:12.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "Jayanagar",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        },
+        {
+          "id": "jay-entrance",
+          "kind": "entrance",
+          "url": "/airo-assets/images/pages/properties/detail-pool",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:17:05.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "Jayanagar",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        },
+        {
+          "id": "jay-pan",
+          "kind": "pan_clip",
+          "url": "/airo-assets/images/pages/properties/goa-villa",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:18:00.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "Jayanagar",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        }
+      ],
+      "requiresApprover": true,
+      "approverId": "u-approver",
+      "approverApproved": false,
+      "cooccupantId": "u-cooccupant",
+      "status": "pending_approver",
+      "rating": 0,
+      "reviewCount": 0,
+      "hostTrustScore": 96,
+      "hostCompletedStays": 12,
+      "linenReadyForNextStay": true,
+      "checkInInstructions": "Verify at main gate with host Priya.",
+      "houseRules": [
+        "Verified women guests only"
+      ],
+      "createdAt": "2026-11-30T11:00:00.000Z"
+    },
+    {
+      "id": "marathahalli-work-pod",
+      "hostId": "u-approver",
+      "hostName": "Suresh Kulkarni",
+      "type": "Studio Flat",
+      "area": "Marathahalli",
+      "title": "Marathahalli ORR Work Studio",
+      "description": "Compact executive studio right off Outer Ring Road. Live media captured and awaiting admin safety approval.",
+      "pricePerNight": 950,
+      "minNights": 1,
+      "audienceRule": "unrestricted",
+      "hostIsOccupant": false,
+      "amenities": [
+        "Wi-Fi",
+        "Air Conditioning",
+        "Linen Provided",
+        "Work Desk",
+        "Power Backup"
+      ],
+      "linenProvided": true,
+      "media": [
+        {
+          "id": "mar-room",
+          "kind": "room",
+          "url": "/airo-assets/images/pages/properties/pondicherry-villa",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:15:00.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "Marathahalli",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        },
+        {
+          "id": "mar-washroom",
+          "kind": "washroom",
+          "url": "/airo-assets/images/pages/properties/detail-interior",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:16:12.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "Marathahalli",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        },
+        {
+          "id": "mar-entrance",
+          "kind": "entrance",
+          "url": "/airo-assets/images/pages/properties/detail-pool",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:17:05.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "Marathahalli",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        },
+        {
+          "id": "mar-pan",
+          "kind": "pan_clip",
+          "url": "/airo-assets/images/pages/properties/pondicherry-villa",
+          "capturedLive": true,
+          "captureTime": "2026-11-20T10:18:00.000Z",
+          "locationCheck": {
+            "verified": true,
+            "area": "Marathahalli",
+            "lat": 12.9352,
+            "lng": 77.6245
+          }
+        }
+      ],
+      "requiresApprover": false,
+      "approverId": null,
+      "approverApproved": true,
+      "cooccupantId": null,
+      "status": "pending_admin",
+      "rating": 0,
+      "reviewCount": 0,
+      "hostTrustScore": 84,
+      "hostCompletedStays": 6,
+      "linenReadyForNextStay": true,
+      "checkInInstructions": "Keypad entry on 2nd floor.",
+      "houseRules": [
+        "Quiet hours after 10 PM"
+      ],
+      "createdAt": "2026-12-01T08:30:00.000Z"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bk-mx6348vh-akv9",
+      "listingId": "koramangala-coliving",
+      "listingTitle": "Koramangala Co-living Studio",
+      "listingArea": "Koramangala",
+      "listingType": "Co-living",
+      "guestId": "u-mx62z339-wbad",
+      "guestName": "Raghavendra Reddy k",
+      "guestRating": 0,
+      "guestCompletedStays": 0,
+      "guestOnTimeStreak": 0,
+      "hostId": "u-host",
+      "hostName": "Priya Nair",
+      "approverId": "u-approver",
+      "cooccupantId": "u-cooccupant",
+      "checkInDate": "2026-12-03",
+      "nights": 1,
+      "listPricePerNight": 799,
+      "offerPricePerNight": 799,
+      "counterRoundsUsed": 0,
+      "offerHistory": [
+        {
+          "by": "guest",
+          "userId": "u-mx62z339-wbad",
+          "amount": 799,
+          "at": "2026-12-02T12:11:01.229Z"
+        }
+      ],
+      "includeProtection": true,
+      "priceLines": {
+        "nightlyRate": 799,
+        "nights": 1,
+        "staySubtotal": 799,
+        "guestFee": 49,
+        "protectionFee": 79,
+        "gstAmount": 111,
+        "taxInclusive": false,
+        "grandTotal": 1038
+      },
+      "payoutLines": [
+        {
+          "party": "host",
+          "userId": "u-host",
+          "label": "Host (Priya Nair)",
+          "pct": 75,
+          "amount": 599,
+          "state": "held"
+        },
+        {
+          "party": "approver",
+          "userId": "u-approver",
+          "label": "Property Approver",
+          "pct": 10,
+          "amount": 80,
+          "state": "held"
+        },
+        {
+          "party": "cooccupant",
+          "userId": "u-cooccupant",
+          "label": "Co-occupant",
+          "pct": 5,
+          "amount": 40,
+          "state": "held"
+        },
+        {
+          "party": "platform",
+          "userId": null,
+          "label": "Platform Fee",
+          "pct": 10,
+          "amount": 80,
+          "state": "held"
+        }
+      ],
+      "state": "confirmed",
+      "paidAt": null,
+      "checkedInAt": null,
+      "holdEndAt": null,
+      "checkInSelfieUrl": null,
+      "checkInUnitPhotoUrl": null,
+      "verifierCheckedOutAt": null,
+      "hostCheckedOutAt": null,
+      "linenCollectedForWash": false,
+      "isOverstay": false,
+      "mismatchReport": null,
+      "cancellationRefundAmount": null,
+      "invoiceNumber": "INV-NEST-6133",
+      "checkInInstructions": "Enter Gate B via biometric code #4491, meet on-site verifier Ramesh at reception desk. Wi-Fi: BASA_5G / NestStay26.",
+      "createdAt": "2026-12-02T12:11:01.230Z"
+    },
+    {
+      "id": "bk-mx56al27-q43i",
+      "listingId": "koramangala-coliving",
+      "listingTitle": "Koramangala Co-living Studio",
+      "listingArea": "Koramangala",
+      "listingType": "Co-living",
+      "guestId": "u-mx569g0c-f0z9",
+      "guestName": "hio",
+      "guestRating": 0,
+      "guestCompletedStays": 0,
+      "guestOnTimeStreak": 0,
+      "hostId": "u-host",
+      "hostName": "Priya Nair",
+      "approverId": "u-approver",
+      "cooccupantId": "u-cooccupant",
+      "checkInDate": "2026-12-02",
+      "nights": 1,
+      "listPricePerNight": 799,
+      "offerPricePerNight": 799,
+      "counterRoundsUsed": 0,
+      "offerHistory": [
+        {
+          "by": "guest",
+          "userId": "u-mx569g0c-f0z9",
+          "amount": 799,
+          "at": "2026-12-01T20:52:09.631Z"
+        }
+      ],
+      "includeProtection": true,
+      "priceLines": {
+        "nightlyRate": 799,
+        "nights": 1,
+        "staySubtotal": 799,
+        "guestFee": 49,
+        "protectionFee": 79,
+        "gstAmount": 111,
+        "taxInclusive": false,
+        "grandTotal": 1038
+      },
+      "payoutLines": [
+        {
+          "party": "host",
+          "userId": "u-host",
+          "label": "Host (Priya Nair)",
+          "pct": 75,
+          "amount": 599,
+          "state": "held"
+        },
+        {
+          "party": "approver",
+          "userId": "u-approver",
+          "label": "Property Approver",
+          "pct": 10,
+          "amount": 80,
+          "state": "held"
+        },
+        {
+          "party": "cooccupant",
+          "userId": "u-cooccupant",
+          "label": "Co-occupant",
+          "pct": 5,
+          "amount": 40,
+          "state": "held"
+        },
+        {
+          "party": "platform",
+          "userId": null,
+          "label": "Platform Fee",
+          "pct": 10,
+          "amount": 80,
+          "state": "held"
+        }
+      ],
+      "state": "declined",
+      "paidAt": null,
+      "checkedInAt": null,
+      "holdEndAt": null,
+      "checkInSelfieUrl": null,
+      "checkInUnitPhotoUrl": null,
+      "verifierCheckedOutAt": null,
+      "hostCheckedOutAt": null,
+      "linenCollectedForWash": false,
+      "isOverstay": false,
+      "mismatchReport": null,
+      "cancellationRefundAmount": null,
+      "invoiceNumber": "INV-NEST-9804",
+      "checkInInstructions": "Enter Gate B via biometric code #4491, meet on-site verifier Ramesh at reception desk. Wi-Fi: BASA_5G / NestStay26.",
+      "createdAt": "2026-12-01T20:52:09.631Z"
+    },
+    {
+      "id": "bk-mx559tye-6irz",
+      "listingId": "koramangala-coliving",
+      "listingTitle": "Koramangala Co-living Studio",
+      "listingArea": "Koramangala",
+      "listingType": "Co-living",
+      "guestId": "u-admin",
+      "guestName": "Raghavendra Admin",
+      "guestRating": 5,
+      "guestCompletedStays": 10,
+      "guestOnTimeStreak": 10,
+      "hostId": "u-host",
+      "hostName": "Priya Nair",
+      "approverId": "u-approver",
+      "cooccupantId": "u-cooccupant",
+      "checkInDate": "2026-12-02",
+      "nights": 2,
+      "listPricePerNight": 799,
+      "offerPricePerNight": 799,
+      "counterRoundsUsed": 1,
+      "offerHistory": [
+        {
+          "by": "guest",
+          "userId": "u-admin",
+          "amount": 799,
+          "at": "2026-12-01T20:23:34.886Z"
+        },
+        {
+          "by": "host",
+          "userId": "u-host",
+          "amount": 799,
+          "at": "2026-12-02T12:18:47.660Z"
+        }
+      ],
+      "includeProtection": true,
+      "priceLines": {
+        "nightlyRate": 799,
+        "nights": 2,
+        "staySubtotal": 1598,
+        "guestFee": 49,
+        "protectionFee": 79,
+        "gstAmount": 207,
+        "taxInclusive": false,
+        "grandTotal": 1933
+      },
+      "payoutLines": [
+        {
+          "party": "host",
+          "userId": "u-host",
+          "label": "Host (Priya Nair)",
+          "pct": 75,
+          "amount": 1199,
+          "state": "held"
+        },
+        {
+          "party": "approver",
+          "userId": "u-approver",
+          "label": "Property Approver",
+          "pct": 10,
+          "amount": 160,
+          "state": "held"
+        },
+        {
+          "party": "cooccupant",
+          "userId": "u-cooccupant",
+          "label": "Co-occupant",
+          "pct": 5,
+          "amount": 80,
+          "state": "held"
+        },
+        {
+          "party": "platform",
+          "userId": null,
+          "label": "Platform Fee",
+          "pct": 10,
+          "amount": 160,
+          "state": "held"
+        }
+      ],
+      "state": "countered",
+      "paidAt": null,
+      "checkedInAt": null,
+      "holdEndAt": null,
+      "checkInSelfieUrl": null,
+      "checkInUnitPhotoUrl": null,
+      "verifierCheckedOutAt": null,
+      "hostCheckedOutAt": null,
+      "linenCollectedForWash": false,
+      "isOverstay": false,
+      "mismatchReport": null,
+      "cancellationRefundAmount": null,
+      "invoiceNumber": "INV-NEST-7417",
+      "checkInInstructions": "Enter Gate B via biometric code #4491, meet on-site verifier Ramesh at reception desk. Wi-Fi: BASA_5G / NestStay26.",
+      "createdAt": "2026-12-01T20:23:34.886Z"
+    },
+    {
+      "id": "bk-1001",
+      "listingId": "koramangala-coliving",
+      "listingTitle": "Koramangala Co-living Studio",
+      "listingArea": "Koramangala",
+      "listingType": "Co-living",
+      "guestId": "u-guest-f",
+      "guestName": "Ananya Rao",
+      "guestRating": 4.9,
+      "guestCompletedStays": 4,
+      "guestOnTimeStreak": 4,
+      "hostId": "u-host",
+      "hostName": "Priya Nair",
+      "approverId": "u-approver",
+      "cooccupantId": "u-cooccupant",
+      "checkInDate": "2026-12-05",
+      "nights": 2,
+      "listPricePerNight": 799,
+      "offerPricePerNight": 900,
+      "counterRoundsUsed": 1,
+      "offerHistory": [
+        {
+          "by": "guest",
+          "userId": "u-guest-f",
+          "amount": 750,
+          "note": "Arriving for a 2-day sprint near 5th Block. Happy to check in before 6 PM.",
+          "at": "2026-12-01T17:03:41.406Z"
+        },
+        {
+          "by": "host",
+          "userId": "u-host",
+          "amount": 900,
+          "at": "2026-12-02T12:19:53.877Z"
+        }
+      ],
+      "includeProtection": true,
+      "priceLines": {
+        "nightlyRate": 900,
+        "nights": 2,
+        "staySubtotal": 1800,
+        "guestFee": 49,
+        "protectionFee": 79,
+        "gstAmount": 231,
+        "taxInclusive": false,
+        "grandTotal": 2159
+      },
+      "payoutLines": [
+        {
+          "party": "host",
+          "userId": "u-host",
+          "label": "Host (Priya Nair)",
+          "pct": 75,
+          "amount": 1350,
+          "state": "held"
+        },
+        {
+          "party": "approver",
+          "userId": "u-approver",
+          "label": "Property Approver",
+          "pct": 10,
+          "amount": 180,
+          "state": "held"
+        },
+        {
+          "party": "cooccupant",
+          "userId": "u-cooccupant",
+          "label": "Co-occupant",
+          "pct": 5,
+          "amount": 90,
+          "state": "held"
+        },
+        {
+          "party": "platform",
+          "userId": null,
+          "label": "Platform Fee",
+          "pct": 10,
+          "amount": 180,
+          "state": "held"
+        }
+      ],
+      "state": "countered",
+      "paidAt": null,
+      "checkedInAt": null,
+      "holdEndAt": null,
+      "checkInSelfieUrl": null,
+      "checkInUnitPhotoUrl": null,
+      "verifierCheckedOutAt": null,
+      "hostCheckedOutAt": null,
+      "linenCollectedForWash": false,
+      "isOverstay": false,
+      "mismatchReport": null,
+      "cancellationRefundAmount": null,
+      "invoiceNumber": "INV-NEST-1001",
+      "checkInInstructions": "Enter Gate B via biometric code #4491, meet on-site verifier Ramesh at reception desk. Wi-Fi: BASA_5G / NestStay26.",
+      "createdAt": "2026-12-01T17:03:41.406Z"
+    },
+    {
+      "id": "bk-1002",
+      "listingId": "indiranagar-pg-women",
+      "listingTitle": "Indiranagar Women's PG",
+      "listingArea": "Indiranagar",
+      "listingType": "PG Bed",
+      "guestId": "u-guest-f",
+      "guestName": "Ananya Rao",
+      "guestRating": 4.9,
+      "guestCompletedStays": 4,
+      "guestOnTimeStreak": 4,
+      "hostId": "u-host",
+      "hostName": "Priya Nair",
+      "approverId": "u-approver",
+      "cooccupantId": "u-cooccupant",
+      "checkInDate": "2026-12-01",
+      "nights": 3,
+      "listPricePerNight": 499,
+      "offerPricePerNight": 499,
+      "counterRoundsUsed": 0,
+      "offerHistory": [
+        {
+          "by": "guest",
+          "userId": "u-guest-f",
+          "amount": 499,
+          "note": "Standard rate booking for 3 nights.",
+          "at": "2026-11-30T18:03:41.406Z"
+        }
+      ],
+      "includeProtection": false,
+      "priceLines": {
+        "nightlyRate": 499,
+        "nights": 3,
+        "staySubtotal": 1497,
+        "guestFee": 49,
+        "protectionFee": 0,
+        "gstAmount": 186,
+        "taxInclusive": false,
+        "grandTotal": 1732
+      },
+      "payoutLines": [
+        {
+          "party": "host",
+          "userId": "u-host",
+          "label": "Host (Priya Nair)",
+          "pct": 75,
+          "amount": 1123,
+          "state": "held"
+        },
+        {
+          "party": "approver",
+          "userId": "u-approver",
+          "label": "Property Approver",
+          "pct": 10,
+          "amount": 150,
+          "state": "held"
+        },
+        {
+          "party": "cooccupant",
+          "userId": "u-cooccupant",
+          "label": "Co-occupant",
+          "pct": 5,
+          "amount": 75,
+          "state": "held"
+        },
+        {
+          "party": "platform",
+          "userId": null,
+          "label": "Platform Fee",
+          "pct": 10,
+          "amount": 150,
+          "state": "held"
+        }
+      ],
+      "state": "paid",
+      "paidAt": "2026-11-30T20:03:41.406Z",
+      "checkedInAt": null,
+      "holdEndAt": null,
+      "checkInSelfieUrl": null,
+      "checkInUnitPhotoUrl": null,
+      "verifierCheckedOutAt": null,
+      "hostCheckedOutAt": null,
+      "linenCollectedForWash": false,
+      "isOverstay": false,
+      "mismatchReport": null,
+      "cancellationRefundAmount": null,
+      "invoiceNumber": "INV-NEST-1002",
+      "checkInInstructions": "Ring bell at 12th Main Violet Gate. Warden checks verified ID badge and hands over Room 204 key + fresh linen pack.",
+      "createdAt": "2026-11-30T18:03:41.406Z"
+    },
+    {
+      "id": "bk-1003",
+      "listingId": "hsr-studio-flat",
+      "listingTitle": "HSR Layout Studio Flat",
+      "listingArea": "HSR Layout",
+      "listingType": "Studio Flat",
+      "guestId": "u-guest-m",
+      "guestName": "Karthik Menon",
+      "guestRating": 4.7,
+      "guestCompletedStays": 2,
+      "guestOnTimeStreak": 2,
+      "hostId": "u-host",
+      "hostName": "Priya Nair",
+      "approverId": null,
+      "cooccupantId": null,
+      "checkInDate": "2026-11-30",
+      "nights": 2,
+      "listPricePerNight": 1200,
+      "offerPricePerNight": 1150,
+      "counterRoundsUsed": 1,
+      "offerHistory": [
+        {
+          "by": "guest",
+          "userId": "u-guest-m",
+          "amount": 1080,
+          "note": "Work trip to HSR Sector 2.",
+          "at": "2026-11-29T20:03:41.406Z"
+        },
+        {
+          "by": "host",
+          "userId": "u-host",
+          "amount": 1150,
+          "note": "Can do ₹1,150/night with early check-in.",
+          "at": "2026-11-29T22:03:41.406Z"
+        }
+      ],
+      "includeProtection": true,
+      "priceLines": {
+        "nightlyRate": 1150,
+        "nights": 2,
+        "staySubtotal": 2300,
+        "guestFee": 49,
+        "protectionFee": 79,
+        "gstAmount": 291,
+        "taxInclusive": false,
+        "grandTotal": 2719
+      },
+      "payoutLines": [
+        {
+          "party": "host",
+          "userId": "u-host",
+          "label": "Host (Priya Nair)",
+          "pct": 90,
+          "amount": 2070,
+          "state": "held"
+        },
+        {
+          "party": "platform",
+          "userId": null,
+          "label": "Platform Fee",
+          "pct": 10,
+          "amount": 230,
+          "state": "held"
+        }
+      ],
+      "state": "checked_in",
+      "paidAt": "2026-11-30T04:03:41.406Z",
+      "checkedInAt": "2026-12-01T18:03:41.406Z",
+      "holdEndAt": "2026-12-02T06:03:41.406Z",
+      "checkInSelfieUrl": "/airo-assets/images/pages/properties/detail-interior",
+      "checkInUnitPhotoUrl": "/airo-assets/images/pages/properties/rajasthan-palace",
+      "verifierCheckedOutAt": "2026-12-01T20:19:55.731Z",
+      "hostCheckedOutAt": null,
+      "linenCollectedForWash": true,
+      "isOverstay": false,
+      "mismatchReport": null,
+      "cancellationRefundAmount": null,
+      "invoiceNumber": "INV-NEST-1003",
+      "checkInInstructions": "Smart lock keypad on Floor 3, Flat 302. Temporary PIN sent 1 hour before arrival.",
+      "createdAt": "2026-11-29T20:03:41.406Z"
+    },
+    {
+      "id": "bk-1004",
+      "listingId": "btm-coliving-unisex",
+      "listingTitle": "BTM Layout Co-living",
+      "listingArea": "BTM Layout",
+      "listingType": "Co-living",
+      "guestId": "u-guest-m",
+      "guestName": "Karthik Menon",
+      "guestRating": 4.7,
+      "guestCompletedStays": 2,
+      "guestOnTimeStreak": 2,
+      "hostId": "u-host",
+      "hostName": "Priya Nair",
+      "approverId": "u-approver",
+      "cooccupantId": null,
+      "checkInDate": "2026-11-29",
+      "nights": 2,
+      "listPricePerNight": 699,
+      "offerPricePerNight": 699,
+      "counterRoundsUsed": 0,
+      "offerHistory": [
+        {
+          "by": "guest",
+          "userId": "u-guest-m",
+          "amount": 699,
+          "at": "2026-11-28T20:03:41.406Z"
+        }
+      ],
+      "includeProtection": false,
+      "priceLines": {
+        "nightlyRate": 699,
+        "nights": 2,
+        "staySubtotal": 1398,
+        "guestFee": 49,
+        "protectionFee": 0,
+        "gstAmount": 174,
+        "taxInclusive": false,
+        "grandTotal": 1621
+      },
+      "payoutLines": [
+        {
+          "party": "host",
+          "userId": "u-host",
+          "label": "Host (Priya Nair)",
+          "pct": 80,
+          "amount": 1118,
+          "state": "held"
+        },
+        {
+          "party": "approver",
+          "userId": "u-approver",
+          "label": "Property Approver",
+          "pct": 10,
+          "amount": 140,
+          "state": "held"
+        },
+        {
+          "party": "platform",
+          "userId": null,
+          "label": "Platform Fee",
+          "pct": 10,
+          "amount": 140,
+          "state": "held"
+        }
+      ],
+      "state": "refunded",
+      "paidAt": "2026-11-29T08:03:41.406Z",
+      "checkedInAt": "2026-12-01T18:03:41.406Z",
+      "holdEndAt": "2026-12-02T06:03:41.406Z",
+      "checkInSelfieUrl": "/airo-assets/images/pages/properties/detail-interior",
+      "checkInUnitPhotoUrl": "/airo-assets/images/pages/properties/coorg-cottage",
+      "verifierCheckedOutAt": null,
+      "hostCheckedOutAt": null,
+      "linenCollectedForWash": false,
+      "isOverstay": false,
+      "mismatchReport": {
+        "id": "disp-101",
+        "reason": "AC not cooling as shown in listing",
+        "details": "Room AC unit was tripping the MCB on arrival. Reported within the 12-hour hold window with live photo.",
+        "photoUrl": "/airo-assets/images/pages/properties/coorg-cottage",
+        "createdAt": "2026-12-01T19:03:41.406Z",
+        "status": "resolved_partial_refund",
+        "refundAmount": 811,
+        "resolutionNote": "Partial goodwill refund issued.",
+        "resolvedAt": "2026-12-01T20:54:21.781Z",
+        "resolvedBy": "Raghavendra Admin"
+      },
+      "cancellationRefundAmount": null,
+      "invoiceNumber": "INV-NEST-1004",
+      "checkInInstructions": "Front lobby manned 24x7. Present your BASA check-in selfie confirmation.",
+      "createdAt": "2026-11-28T20:03:41.406Z"
+    },
+    {
+      "id": "bk-1005",
+      "listingId": "koramangala-coliving",
+      "listingTitle": "Koramangala Co-living Studio",
+      "listingArea": "Koramangala",
+      "listingType": "Co-living",
+      "guestId": "u-guest-f",
+      "guestName": "Ananya Rao",
+      "guestRating": 4.9,
+      "guestCompletedStays": 4,
+      "guestOnTimeStreak": 4,
+      "hostId": "u-host",
+      "hostName": "Priya Nair",
+      "approverId": "u-approver",
+      "cooccupantId": "u-cooccupant",
+      "checkInDate": "2026-11-21",
+      "nights": 2,
+      "listPricePerNight": 799,
+      "offerPricePerNight": 799,
+      "counterRoundsUsed": 0,
+      "offerHistory": [
+        {
+          "by": "guest",
+          "userId": "u-guest-f",
+          "amount": 799,
+          "at": "2026-11-21T00:03:41.406Z"
+        }
+      ],
+      "includeProtection": false,
+      "priceLines": {
+        "nightlyRate": 799,
+        "nights": 2,
+        "staySubtotal": 1598,
+        "guestFee": 49,
+        "protectionFee": 0,
+        "gstAmount": 198,
+        "taxInclusive": false,
+        "grandTotal": 1845
+      },
+      "payoutLines": [
+        {
+          "party": "host",
+          "userId": "u-host",
+          "label": "Host (Priya Nair)",
+          "pct": 75,
+          "amount": 1199,
+          "state": "released"
+        },
+        {
+          "party": "approver",
+          "userId": "u-approver",
+          "label": "Property Approver",
+          "pct": 10,
+          "amount": 160,
+          "state": "released"
+        },
+        {
+          "party": "cooccupant",
+          "userId": "u-cooccupant",
+          "label": "Co-occupant",
+          "pct": 5,
+          "amount": 80,
+          "state": "released"
+        },
+        {
+          "party": "platform",
+          "userId": null,
+          "label": "Platform Fee",
+          "pct": 10,
+          "amount": 160,
+          "state": "released"
+        }
+      ],
+      "state": "completed",
+      "paidAt": "2026-11-21T05:03:41.406Z",
+      "checkedInAt": "2026-11-21T20:03:41.406Z",
+      "holdEndAt": "2026-11-22T08:03:41.406Z",
+      "checkInSelfieUrl": "/airo-assets/images/pages/home/property-large",
+      "checkInUnitPhotoUrl": "/airo-assets/images/pages/properties/detail-interior",
+      "verifierCheckedOutAt": "2026-11-23T20:03:41.406Z",
+      "hostCheckedOutAt": "2026-11-23T21:03:41.406Z",
+      "linenCollectedForWash": true,
+      "isOverstay": false,
+      "mismatchReport": null,
+      "cancellationRefundAmount": null,
+      "invoiceNumber": "INV-NEST-1005",
+      "checkInInstructions": "Enter Gate B via biometric code #4491, meet on-site verifier Ramesh at reception desk. Wi-Fi: BASA_5G / NestStay26.",
+      "createdAt": "2026-11-21T00:03:41.406Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "bookingId": "bk-1005",
+      "listingId": "koramangala-coliving",
+      "authorId": "u-guest-f",
+      "authorName": "Ananya Rao",
+      "targetUserId": "u-host",
+      "direction": "guest_to_host",
+      "stars": 5,
+      "subRatings": {
+        "cleanliness": 5,
+        "mealsAndLinen": 5,
+        "hostVibe": 5,
+        "gateAndVerificationSpeed": 5
+      },
+      "tags": [
+        "Spotless room",
+        "Fast gate check-in",
+        "Fresh linen",
+        "Accurate photos"
+      ],
+      "text": "Matched the live-captured walkthrough 100%. Biometric check-in took under two minutes and fresh linen was already sealed on the bed.",
+      "reply": {
+        "text": "Thank you Ananya! Wonderful hosting you — welcome back anytime.",
+        "repliedAt": "2026-11-24T08:03:41.406Z",
+        "repliedBy": "u-host"
+      },
+      "createdAt": "2026-11-24T03:03:41.406Z"
+    },
+    {
+      "id": "rev-2",
+      "bookingId": "bk-0990",
+      "listingId": "indiranagar-pg-women",
+      "authorId": "u-cooccupant",
+      "authorName": "Meera Krishnan",
+      "targetUserId": "u-host",
+      "direction": "guest_to_host",
+      "stars": 5,
+      "subRatings": {
+        "cleanliness": 5,
+        "mealsAndLinen": 5,
+        "hostVibe": 5,
+        "gateAndVerificationSpeed": 4
+      },
+      "tags": [
+        "Safe neighbourhood",
+        "Great meals",
+        "Warm host"
+      ],
+      "text": "Felt completely safe as a solo traveller. Homestyle breakfast and clean washrooms.",
+      "createdAt": "2026-11-19T08:03:41.406Z"
+    }
+  ],
+  "savedItems": [
+    {
+      "userId": "u-guest-f",
+      "listingId": "hsr-studio-flat",
+      "createdAt": "2026-12-03T10:25:01.693Z"
+    },
+    {
+      "userId": "u-mx62z339-wbad",
+      "listingId": "indiranagar-pg-women",
+      "createdAt": "2026-12-02T12:11:49.459Z"
+    },
+    {
+      "userId": "u-mx62z339-wbad",
+      "listingId": "hsr-studio-flat",
+      "createdAt": "2026-12-02T12:11:18.240Z"
+    },
+    {
+      "userId": "u-mx62z339-wbad",
+      "listingId": "koramangala-coliving",
+      "createdAt": "2026-12-02T12:11:13.705Z"
+    },
+    {
+      "userId": "u-guest-f",
+      "listingId": "koramangala-coliving",
+      "createdAt": "2026-12-01T08:03:41.406Z"
+    },
+    {
+      "userId": "u-guest-f",
+      "listingId": "indiranagar-pg-women",
+      "createdAt": "2026-12-01T10:03:41.406Z"
+    }
+  ],
+  "rewards": [
+    {
+      "id": "rew-1",
+      "userId": "u-guest-f",
+      "tier": "Bronze",
+      "rewardLabel": "₹200 Stay Voucher",
+      "voucherCode": "NEST-BRZ-4821",
+      "state": "unlocked",
+      "createdAt": "2026-10-15T10:00:00.000Z"
+    },
+    {
+      "id": "rew-2",
+      "userId": "u-guest-m",
+      "tier": "Bronze",
+      "rewardLabel": "₹200 Stay Voucher",
+      "voucherCode": "NEST-BRZ-7319",
+      "state": "unlocked",
+      "createdAt": "2026-11-10T10:00:00.000Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "ntf-mx63fnv9-xw6z",
+      "userId": "u-guest-f",
+      "type": "counter",
+      "title": "Counter-offer: ₹900/night",
+      "body": "Priya Nair countered at ₹900/night for Koramangala Co-living Studio.",
+      "deepLink": "/bookings/bk-1001",
+      "channel": "push",
+      "read": false,
+      "createdAt": "2026-12-02T12:19:53.877Z"
+    },
+    {
+      "id": "ntf-mx63e8rw-t6br",
+      "userId": "u-admin",
+      "type": "counter",
+      "title": "Counter-offer: ₹799/night",
+      "body": "Priya Nair countered at ₹799/night for Koramangala Co-living Studio.",
+      "deepLink": "/bookings/bk-mx559tye-6irz",
+      "channel": "push",
+      "read": false,
+      "createdAt": "2026-12-02T12:18:47.660Z"
+    },
+    {
+      "id": "ntf-mx63dr3r-iq1p",
+      "userId": "u-mx569g0c-f0z9",
+      "type": "offer",
+      "title": "Offer declined",
+      "body": "Offer for Koramangala Co-living Studio was declined.",
+      "deepLink": "/bookings/bk-mx56al27-q43i",
+      "channel": "in_app",
+      "read": false,
+      "createdAt": "2026-12-02T12:18:24.759Z"
+    },
+    {
+      "id": "ntf-mx63dkkh-4won",
+      "userId": "u-mx62z339-wbad",
+      "type": "offer",
+      "title": "Offer accepted — ready to pay",
+      "body": "Koramangala Co-living Studio is confirmed at ₹799/night. Complete online payment to hold your stay.",
+      "deepLink": "/bookings/bk-mx6348vh-akv9",
+      "channel": "whatsapp_sms",
+      "read": false,
+      "createdAt": "2026-12-02T12:18:16.289Z"
+    },
+    {
+      "id": "ntf-mx6348vi-n175",
+      "userId": "u-host",
+      "type": "offer",
+      "title": "New offer ₹799/night from Raghavendra Reddy k",
+      "body": "Raghavendra Reddy k (New★ · 0 stays · 0 streak) requested 1 night(s) at Koramangala Co-living Studio.",
+      "deepLink": "/host",
+      "channel": "push",
+      "read": true,
+      "createdAt": "2026-12-02T12:11:01.230Z"
+    },
+    {
+      "id": "ntf-mx56df11-r6ov",
+      "userId": "u-guest-m",
+      "type": "dispute",
+      "title": "Dispute resolved by admin",
+      "body": "Refund of ₹811 issued for BTM Layout Co-living.",
+      "deepLink": "/bookings/bk-1004",
+      "channel": "whatsapp_sms",
+      "read": false,
+      "createdAt": "2026-12-01T20:54:21.781Z"
+    },
+    {
+      "id": "ntf-mx56al27-mkv3",
+      "userId": "u-host",
+      "type": "offer",
+      "title": "New offer ₹799/night from hio",
+      "body": "hio (New★ · 0 stays · 0 streak) requested 1 night(s) at Koramangala Co-living Studio.",
+      "deepLink": "/host",
+      "channel": "push",
+      "read": true,
+      "createdAt": "2026-12-01T20:52:09.631Z"
+    },
+    {
+      "id": "ntf-mx559tye-31l9",
+      "userId": "u-host",
+      "type": "offer",
+      "title": "New offer ₹799/night from Raghavendra Admin",
+      "body": "Raghavendra Admin (5★ · 10 stays · 10 streak) requested 2 night(s) at Koramangala Co-living Studio.",
+      "deepLink": "/host",
+      "channel": "push",
+      "read": true,
+      "createdAt": "2026-12-01T20:23:34.886Z"
+    },
+    {
+      "id": "ntf-1",
+      "userId": "u-guest-f",
+      "type": "payment",
+      "title": "Payment held safely in escrow",
+      "body": "₹1,734 for Indiranagar Women's PG is held until 12h after check-in.",
+      "deepLink": "/bookings/bk-1002",
+      "channel": "in_app",
+      "read": false,
+      "createdAt": "2026-11-30T20:03:41.406Z"
+    },
+    {
+      "id": "ntf-2",
+      "userId": "u-guest-f",
+      "type": "checkin",
+      "title": "WhatsApp Reminder: Check-in opens today",
+      "body": "[WA Template: CHECKIN_READY] Complete your live selfie check-in at Indiranagar Women's PG.",
+      "deepLink": "/bookings/bk-1002",
+      "channel": "whatsapp_sms",
+      "read": false,
+      "createdAt": "2026-12-01T18:03:41.406Z"
+    },
+    {
+      "id": "ntf-3",
+      "userId": "u-host",
+      "type": "offer",
+      "title": "New offer ₹750/night from Ananya Rao",
+      "body": "Ananya (4.9★ · 4 stays · 4-stay streak) sent an offer for Koramangala Co-living Studio.",
+      "deepLink": "/host",
+      "channel": "push",
+      "read": true,
+      "createdAt": "2026-12-01T17:03:41.406Z"
+    },
+    {
+      "id": "ntf-4",
+      "userId": "u-approver",
+      "type": "approval",
+      "title": "Listing awaiting your approval",
+      "body": "Priya Nair submitted Jayanagar 4th Block Women Suite for property approver sign-off.",
+      "deepLink": "/approver",
+      "channel": "in_app",
+      "read": false,
+      "createdAt": "2026-12-01T00:03:41.406Z"
+    },
+    {
+      "id": "ntf-5",
+      "userId": "u-admin",
+      "type": "dispute",
+      "title": "Mismatch report froze payout on bk-1004",
+      "body": "Karthik Menon reported AC not cooling inside the 12h hold window at BTM Layout Co-living.",
+      "deepLink": "/admin",
+      "channel": "push",
+      "read": false,
+      "createdAt": "2026-12-01T19:03:41.406Z"
+    }
+  ],
+  "config": {
+    "host_share_pct": 75,
+    "approver_share_pct": 10,
+    "cooccupant_share_pct": 5,
+    "platform_fee_pct": 10,
+    "guest_fee_amount": 49,
+    "protection_amount": 79,
+    "offer_band_min_pct": 85,
+    "offer_band_max_pct": 115,
+    "max_counter_rounds": 2,
+    "payout_hold_hours": 12,
+    "min_nights_options": [
+      1,
+      2,
+      3,
+      5,
+      7,
+      14
+    ],
+    "top_rated_min_reviews": 10,
+    "top_rated_min_avg": 4.7,
+    "streak_reset_rule": "late_checkout_or_overstay",
+    "reward_tiers": [
+      {
+        "tier": "Bronze",
+        "staysRequired": 2,
+        "streakRequired": 2,
+        "rewardLabel": "₹200 Stay Voucher",
+        "voucherValue": 200
+      },
+      {
+        "tier": "Silver",
+        "staysRequired": 5,
+        "streakRequired": 4,
+        "rewardLabel": "₹500 Stay Voucher + Priority Gate Check-in",
+        "voucherValue": 500
+      },
+      {
+        "tier": "Gold",
+        "staysRequired": 10,
+        "streakRequired": 8,
+        "rewardLabel": "₹1,200 Stay Voucher + Free Stay Protection",
+        "voucherValue": 1200
+      }
+    ],
+    "seasonal_price_cap_multiple": 1.5,
+    "points_caps": 5000,
+    "points_expiry_months": 12,
+    "refund_policy": [
+      {
+        "hoursBeforeCheckIn": 48,
+        "refundPct": 100,
+        "label": "48+ hours before check-in"
+      },
+      {
+        "hoursBeforeCheckIn": 24,
+        "refundPct": 50,
+        "label": "24–48 hours before check-in"
+      },
+      {
+        "hoursBeforeCheckIn": 0,
+        "refundPct": 0,
+        "label": "Less than 24 hours before check-in"
+      }
+    ],
+    "tax_inclusive": false,
+    "gst_pct": 12,
+    "changedBy": "System Seed",
+    "changedAt": "2026-11-23T09:00:00.000Z"
+  },
+  "auditLog": [
+    {
+      "id": "aud-mx630nf8-t39c",
+      "actorId": "u-mx62z339-wbad",
+      "actorName": "Raghavendra Reddy k",
+      "action": "EXPORT_LEDGER",
+      "target": "bookings_payouts.csv",
+      "details": "Exported 7 booking records.",
+      "timestamp": "2026-12-02T12:08:13.460Z"
+    },
+    {
+      "id": "aud-mx56dnim-x6ko",
+      "actorId": "u-admin",
+      "actorName": "Raghavendra Admin",
+      "action": "SUSPEND_ACCOUNT",
+      "target": "u-mx569g0c-f0z9",
+      "details": "Suspended hio (7097069543).",
+      "timestamp": "2026-12-01T20:54:32.782Z"
+    },
+    {
+      "id": "aud-mx56df11-k68a",
+      "actorId": "u-admin",
+      "actorName": "Raghavendra Admin",
+      "action": "RESOLVE_DISPUTE",
+      "target": "bk-1004",
+      "details": "partial_refund (refund ₹811) — Partial goodwill refund issued.",
+      "timestamp": "2026-12-01T20:54:21.781Z"
+    },
+    {
+      "id": "aud-mx5586kq-a1fi",
+      "actorId": "u-admin",
+      "actorName": "Raghavendra Admin",
+      "action": "EXPORT_LEDGER",
+      "target": "bookings_payouts.csv",
+      "details": "Exported 5 booking records.",
+      "timestamp": "2026-12-01T20:22:17.930Z"
+    },
+    {
+      "id": "aud-1",
+      "actorId": "u-admin",
+      "actorName": "Raghavendra Admin",
+      "action": "APPROVE_LISTING",
+      "target": "koramangala-coliving",
+      "details": "Verified live-captured room, washroom, entrance, and pan clip GPS metadata.",
+      "timestamp": "2026-09-01T11:30:00.000Z"
+    },
+    {
+      "id": "aud-2",
+      "actorId": "u-admin",
+      "actorName": "Raghavendra Admin",
+      "action": "UPDATE_CONFIG",
+      "target": "payout_hold_hours",
+      "details": "Set payout hold window to 12 hours after check-in.",
+      "timestamp": "2026-11-23T09:05:00.000Z"
+    }
+  ],
+  "funnelCounters": {
+    "landingVisits": 1537,
+    "searches": 878,
+    "listingViews": 630
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "hero": {
+    "eyebrow": "For PG and co-living hosts",
+    "headline": "Fill your empty beds. Get paid tonight.",
+    "subheadline": "List your PG, co-living house or flat on BASA. We bring you verified guests for 1-night or longer stays — no broker, no hassle."
+  },
+  "benefits": [
+    {
+      "id": "b1",
+      "title": "Free listing",
+      "description": "No upfront fees, no subscription. List your space for free and only pay a small commission when a booking is confirmed."
+    },
+    {
+      "id": "b2",
+      "title": "Verified guests only",
+      "description": "Every guest is ID-verified before they can book. You see their profile and rating before you accept."
+    },
+    {
+      "id": "b3",
+      "title": "Instant payouts",
+      "description": "Money hits your account within 24 hours of check-in. No waiting, no chasing."
+    },
+    {
+      "id": "b4",
+      "title": "You set the rules",
+      "description": "Women-only, men-only, unisex — you decide. Set your own check-in time, house rules and minimum stay."
+    },
+    {
+      "id": "b5",
+      "title": "Host support 7 days",
+      "description": "Our host team is available every day of the week. Call, WhatsApp or chat — we respond in under 2 hours."
+    },
+    {
+      "id": "b6",
+      "title": "Real photos, real bookings",
+      "description": "We help you take honest photos that attract the right guests. No catfishing, no disputes."
+    }
+  ],
+  "form": {
+    "heading": "Tell us about your space",
+    "subheading": "Takes 2 minutes. We'll call you within 24 hours.",
+    "ownerSection": "Your details",
+    "propertySection": "Your space",
+    "submitText": "Submit listing"
+  }
+}
