@@ -1,8 +1,8 @@
 import express, { type Express, type NextFunction, type Request, type Response } from "express";
 import { fileURLToPath } from "node:url";
 import { isIP } from "node:net";
-import { dirname, extname, join } from "node:path";
-import { readFileSync } from "node:fs";
+import { dirname, extname, join, resolve } from "node:path";
+import { existsSync, readFileSync } from "node:fs";
 
 // <api-imports>
 import contact__formName__post from "./api/contact/[formName]/POST";
@@ -18,6 +18,7 @@ import {
 import { loadIndexNowKey } from "./indexnow-key";
 import { isSystemHost } from "./seo-host";
 import { llmsTxtHandler } from "./llms-txt";
+import { createMediaAssetsMiddleware } from "../../export-plugins/media-assets-plugin";
 
 export interface SsrRenderResult {
 	html: string;
@@ -369,6 +370,8 @@ app.get("/llms.txt", llmsTxtHandler);
 if (import.meta.env.PROD) {
 	const __dirname = dirname(fileURLToPath(import.meta.url));
 	const clientDir = join(__dirname, "client");
+	const projectRoot = resolve(__dirname, "..");
+	const mediaRoot = existsSync(join(projectRoot, "airo-media.json")) ? projectRoot : clientDir;
 	const adSenseRuntimeConfig = loadAdSenseRuntimeConfig(__dirname);
 	const indexNowKey = loadIndexNowKey(__dirname);
 
@@ -379,6 +382,8 @@ if (import.meta.env.PROD) {
 			res.type("text/plain").set("Cache-Control", "public, max-age=86400").send(indexNowKey);
 		});
 	}
+
+	app.use(createMediaAssetsMiddleware(() => mediaRoot));
 
 	app.use(
 		express.static(clientDir, {
